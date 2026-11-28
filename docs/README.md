@@ -1,0 +1,13 @@
+# 当前交付文档
+
+- [完整架构](MODEL_ARCHITECTURE.md)
+- [完整训练与验证流程](TRAINING_WORKFLOW.md)
+- [数据集来源与构建](DATASET_BUILD.md)
+- [模拟器来源与构建](SIMULATOR_BUILD.md)
+- [安装运行](QUICKSTART.md)
+- [交付与附件](DELIVERY.md)
+- [运行验收与截图](CLEAN_RESTORE_VERIFICATION.md)
+- [事实修正](FACTUAL_CORRECTIONS.md)
+- [改动去留](CHANGELOG.md)、[实验结果](EXPERIMENT_RESULTS.md)、[试错台账](EXPERIMENT_LEDGER.csv)
+
+以上为当前交付入口。其余技术文档保留实现细节及历史方案；实验过程按日期查阅。历史原稿集中在history/，不作为新训练默认配置。

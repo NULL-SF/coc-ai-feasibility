@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-21",
+  "scope": "Code and document audit; no runtime/schema/model changes",
+  "registry_sha256": "c6883dcdac41a54d24b0e6b56b0bf1d8d196dbc81e5ceeb9f43428ae82e0ff4a",
+  "sources": {
+    "coc_battle/entity_schema.py": "4dad488cb03e626b9703730fdb04dd313f6c2e43a8b2358999c29fe5619605ad",
+    "coc_battle/entity_observation.py": "85148eadae6b63f5548efc094ac5062932c7e9280087bc8a1ae8d24e8639062a",
+    "coc_battle/spatial.py": "a63aefe7897651e20f41ed874f24a1724ee62d419ccc3467f33e207d8e51cdde",
+    "training/typed_entity_encoder.py": "6e6164a3e37b6711ed44289c6bfbfdec81771ad13f875d11de396e98d7b83ebf",
+    "training/spatial_models.py": "6050924698248089c565c84a36f6ddd068ee4807421694ab36f4e84738a215db",
+    "training/observation_transport.py": "73fa337ccedbc1a1d05bb521026e123f2678d3f2c0fc40b59bbb1fe836662fba",
+    "tests/test_typed_entity_input.py": "dd09925066ae24cc70665bf322cf7cf1b32a869c75379ba9c113600374b64568"
+  },
+  "catalog_coverage_summary": {
+    "buildings": {
+      "records": 105,
+      "unregistered_field_names": 138,
+      "unresolved_reference_entries": 2
+    },
+    "characters": {
+      "records": 195,
+      "unregistered_field_names": 75,
+      "unresolved_reference_entries": 4
+    },
+    "heroes": {
+      "records": 8,
+      "unregistered_field_names": 55,
+      "unresolved_reference_entries": 0
+    },
+    "spells": {
+      "records": 148,
+      "unregistered_field_names": 57,
+      "unresolved_reference_entries": 166
+    },
+    "character_items": {
+      "records": 62,
+      "unregistered_field_names": 19,
+      "unresolved_reference_entries": 0
+    },
+    "weapons": {
+      "records": 14,
+      "unregistered_field_names": 27,
+      "unresolved_reference_entries": 0
+    },
+    "special_abilities": {
+      "records": 302,
+      "unregistered_field_names": 57,
+      "unresolved_reference_entries": 5
+    },
+    "pets": {
+      "records": 18,
+      "unregistered_field_names": 46,
+      "unresolved_reference_entries": 0
+    },
+    "traps": {
+      "records": 21,
+      "unregistered_field_names": 64,
+      "unresolved_reference_entries": 0
+    },
+    "projectiles": {
+      "records": 533,
+      "unregistered_field_names": 59,
+      "unresolved_reference_entries": 0
+    },
+    "obstacles": {
+      "records": 140,
+      "unregistered_field_names": 40,
+      "unresolved_reference_entries": 0
+    },
+    "mini_levels": {
+      "records": 19,
+      "unregistered_field_names": 15,
+      "unresolved_reference_entries": 0
+    },
+    "guardians": {
+      "records": 10,
+      "unregistered_field_names": 21,
+      "unresolved_reference_entries": 0
+    }
+  },
+  "assessment": {
+    "classification": "implemented and coherent for fixed-army combat",
+    "all_historical_issues_resolved": false,
+    "per_key_declarative_constraints": "incomplete",
+    "set_completeness": "partial",
+    "independent_entity_edges": "not implemented",
+    "typed_flat_ipc": "not implemented",
+    "canonical_catalog_aliases": "incomplete",
+    "autonomous_draft": "not implemented in typed v1"
+  },
+  "regression_command": "PYTHONPATH=tests .venv/bin/python -m unittest test_typed_entity_input -q",
+  "regression_result": {
+    "tests": 13,
+    "passed": 13,
+    "seconds": 2.52
+  }
+}

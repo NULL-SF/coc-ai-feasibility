@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "compiled_artifacts": {
+    "android_native_host": {
+      "bytes": 7096,
+      "sha256": "690cabe19ad82fcda248a68b9047c87fcf6b17c3cfe7c699b40418c8813481d0"
+    },
+    "gadget_component": {
+      "bytes": 7656,
+      "sha256": "dca0686eb8bc67d63aa0af951bcfe4c5750c2c3d83cee83554d88d6707925214"
+    },
+    "android_render_host": {
+      "bytes": 9136,
+      "sha256": "e99b5202e5072a88728d881155da2d9684b9328895a9966ba0d4e35ccb187496"
+    },
+    "host_component": {
+      "bytes": 7896,
+      "sha256": "1dd2250fdaaf44bbe4c8c550bab6cc55d9566e7e279f8cfc24a7bdf2d3f33587"
+    },
+    "liboffline_art_host.so": {
+      "bytes": 11840,
+      "sha256": "50a7cccf2484bcd516f03089e3bbf4b0fcffe342f5a1b1912ff7726bf99c1081"
+    },
+    "dex/classes.dex": {
+      "bytes": 12444,
+      "sha256": "f6e6880bc9f7d79881e749af1ad17d949f1c28773d99d39e2d06e82d5b2a6732"
+    },
+    "classes/OfflineBattleHost.class": {
+      "bytes": 2317,
+      "sha256": "8b0e442bf60581233b7072f0ac943cbba92e4ac78e24d7627437a5b171b67dd5"
+    },
+    "classes/com/supercell/titan/HelpshiftTitan.class": {
+      "bytes": 2417,
+      "sha256": "a0fec7c7c7c6ce1c0481448f656ba380b2e021fbdd0aa181de9cf8356636b682"
+    },
+    "classes/com/supercell/titan/ApplicationUtilBase.class": {
+      "bytes": 5851,
+      "sha256": "0a02243d09c282eb540fd450ed675ac3e92ab68635c4bc6036f5700242022a12"
+    },
+    "classes/com/supercell/titan/ThermalMonitor$SessionResult.class": {
+      "bytes": 435,
+      "sha256": "bc6c87bbad8e75938316b1d8c0aea2c56e7da82eb7d7f6ed350bf33d632b46f2"
+    },
+    "classes/com/supercell/titan/ThermalMonitor.class": {
+      "bytes": 2895,
+      "sha256": "a5c35d62499271793112d216bf77421221e5bf3e5a3b3474f5d3682b8eb661aa"
+    },
+    "classes/com/supercell/titan/ThermalMonitor$Session.class": {
+      "bytes": 554,
+      "sha256": "02abcde4e38e6433780b82cd3d82ed5b2b5eda78575b0fcdb2bcc0e2819b3cc0"
+    },
+    "classes/com/supercell/titan/zendesk/IMessagingSdkInitCallback.class": {
+      "bytes": 205,
+      "sha256": "0ca56ab3951cc8dfc9f223f30d08ca69b493c55ec9b8d24b77a4093edb2a309f"
+    },
+    "classes/com/supercell/titan/zendesk/ZendeskKt.class": {
+      "bytes": 686,
+      "sha256": "fb00cc5c54d19eeaaa1c00ad4bc039d80808c4dab4ec5cd1727df52015c11995"
+    }
+  },
+  "commands": [
+    [
+      "${PROJECT_ROOT}/android-runtime/ndk/android-ndk-r26d/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android26-clang",
+      "-D_GNU_SOURCE",
+      "-fPIE",
+      "-pie",
+      "-O2",
+      "${PROJECT_ROOT}/github-ready/simulator/src/android_native_host.c",
+      "-o",
+      "${BUILD_OUTPUT}/android_native_host",
+      "-ldl"
+    ],
+    [
+      "${PROJECT_ROOT}/android-runtime/ndk/android-ndk-r26d/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android26-clang",
+      "-D_GNU_SOURCE",
+      "-fPIE",
+      "-pie",
+      "-O2",
+      "${PROJECT_ROOT}/github-ready/simulator/src/host_bionic_component.c",
+      "-o",
+      "${BUILD_OUTPUT}/host_component",
+      "-ldl"
+    ],
+    [
+      "${PROJECT_ROOT}/android-runtime/ndk/android-ndk-r26d/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android26-clang",
+      "-D_GNU_SOURCE",
+      "-fPIE",
+      "-pie",
+      "-O2",
+      "${PROJECT_ROOT}/github-ready/simulator/src/host_bionic_gadget.c",
+      "-o",
+      "${BUILD_OUTPUT}/gadget_component",
+      "-ldl"
+    ],
+    [
+      "${PROJECT_ROOT}/android-runtime/ndk/android-ndk-r26d/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android26-clang",
+      "-D_GNU_SOURCE",
+      "-fPIE",
+      "-pie",
+      "-O2",
+      "${PROJECT_ROOT}/github-ready/simulator/src/android_render_host.c",
+      "-o",
+      "${BUILD_OUTPUT}/android_render_host",
+      "-ldl",
+      "-lmediandk",
+      "-landroid"
+    ],
+    [
+      "${PROJECT_ROOT}/android-runtime/ndk/android-ndk-r26d/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android26-clang",
+      "-shared",
+      "-fPIC",
+      "-O2",
+      "${PROJECT_ROOT}/github-ready/simulator/src/android_art_render_host.c",
+      "-o",
+      "${BUILD_OUTPUT}/liboffline_art_host.so",
+      "-ldl",
+      "-lmediandk",
+      "-landroid"
+    ],
+    [
+      "/home/kemove/.cache/JetBrains/RemoteDev/dist/6be7d8bc400d7_pycharm-professional-243.23654.74/jbr/bin/javac",
+      "--release",
+      "8",
+      "-Xlint:-options",
+      "-cp",
+      "${PROJECT_ROOT}/android-runtime/android-api-stubs.jar",
+      "-d",
+      "${BUILD_OUTPUT}/classes",
+      "${PROJECT_ROOT}/github-ready/simulator/src/OfflineBattleHost.java",
+      "${PROJECT_ROOT}/github-ready/simulator/src/offline-platform/com/supercell/titan/ApplicationUtilBase.java",
+      "${PROJECT_ROOT}/github-ready/simulator/src/offline-platform/com/supercell/titan/HelpshiftTitan.java",
+      "${PROJECT_ROOT}/github-ready/simulator/src/offline-platform/com/supercell/titan/ThermalMonitor.java",
+      "${PROJECT_ROOT}/github-ready/simulator/src/offline-platform/com/supercell/titan/zendesk/IMessagingSdkInitCallback.java",
+      "${PROJECT_ROOT}/github-ready/simulator/src/offline-platform/com/supercell/titan/zendesk/ZendeskKt.java"
+    ],
+    [
+      "/home/kemove/.cache/JetBrains/RemoteDev/dist/6be7d8bc400d7_pycharm-professional-243.23654.74/jbr/bin/java",
+      "-cp",
+      "${PROJECT_ROOT}/android-runtime/r8-8.3.37.jar",
+      "com.android.tools.r8.D8",
+      "--min-api",
+      "26",
+      "--output",
+      "${BUILD_OUTPUT}/dex",
+      "${BUILD_OUTPUT}/classes/OfflineBattleHost.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/ApplicationUtilBase.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/HelpshiftTitan.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/ThermalMonitor$Session.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/ThermalMonitor$SessionResult.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/ThermalMonitor.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/zendesk/IMessagingSdkInitCallback.class",
+      "${BUILD_OUTPUT}/classes/com/supercell/titan/zendesk/ZendeskKt.class"
+    ]
+  ],
+  "sources": {
+    "OfflineBattleHost.java": "36d1d8cec07549678ffdb3eb372cd2be3306ddfa8c7f14a14bf8b6e782894f50",
+    "host_bionic_gadget.c": "f84950986e7f9da8fee89d505542462fee757eb901bfd2df48378662d134444d",
+    "android_art_render_host.c": "fcc77e019846de34cbddcbdb3a93c081b6bb9a7e0e55ef1857b6b8a7536fc851",
+    "host_bionic_component.c": "32aa6e54b3e5a3da3f33f4c4cf167075d253ba01e00c019ac8ad1186b3ca19de",
+    "android_render_host.c": "f8766a6b45b4b69d566ad5f8c2cbb30edb49bfd721fc6651ac7b3ee9273ee581",
+    "android_native_host.c": "af3344dec6266a98e32abb9649a0ee1f8ac71b6eae6376ca2b7c6ece3c117956",
+    "offline-platform/com/supercell/titan/ApplicationUtilBase.java": "c3e1115b76807b6210b8a803b392f6e191457d085b66257522c4ebaf40284436",
+    "offline-platform/com/supercell/titan/ThermalMonitor.java": "aa9709962f5f780dca0f77d1001eec8b7c6cc0829115f06ab9cba293db904afe",
+    "offline-platform/com/supercell/titan/HelpshiftTitan.java": "938f97efd2c876224bf8bc77b8528ef2a9a8eae273d8d9f9ebb61fd7c92d385b",
+    "offline-platform/com/supercell/titan/zendesk/ZendeskKt.java": "b10c413ff5cc62481484f6b18611f79ed6d0b61c56c7872d9a89b203d17647b2",
+    "offline-platform/com/supercell/titan/zendesk/IMessagingSdkInitCallback.java": "237a65ef1f152130e30c896dbb2074007f96680913e38757411249631c0022ff",
+    "activity-host/AndroidManifest.xml": "761511358885615ef0ed0077e8924451c7ba610e7e21e1df8c82c35b4fc1451a",
+    "activity-host/OfflineBattleActivity.java": "a82cfe56f4d827d30258d371cbf550bf07e93ee9b90197fa95093852037754de"
+  },
+  "game_library_recompiled": false,
+  "deployed": false
+}

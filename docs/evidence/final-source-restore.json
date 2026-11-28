@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "project_root": "/tmp/coc-delivery-final-audit-20261129",
+  "python": "/tmp/coc-delivery-cleancheck/.venv/bin/python",
+  "seconds": 26.312940264993813,
+  "parameters": 2444067,
+  "fixture_max_ticks": 16000,
+  "model_battle_decisions": 4,
+  "after_four_decisions": "Native engine advanced without further commands until terminal",
+  "episode_decisions": 11,
+  "terminal_outcome": {
+    "stars": 0,
+    "destruction": 0,
+    "ended": true,
+    "remaining_native": 0,
+    "source": "native-stars-d87540-damage-1d0-timer-105c410"
+  },
+  "sample_replay_max_abs_error": 0.0,
+  "finite_backward_and_one_temporary_optimizer_step": true,
+  "checkpoints_overwritten": false,
+  "training_run_started": false,
+  "original_worktree_imports": [],
+  "scope": "CPU end-to-end on restored attachments; not a quality experiment, multi-GPU training benchmark or Android UI test"
+}

@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "seconds": 29.74971373801236,
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
+  "episodes": 2,
+  "decisions": [
+    10,
+    10
+  ],
+  "native_terminal": [
+    true,
+    true
+  ],
+  "sampling": {
+    "inference_requests": 20,
+    "inference_batches": 17,
+    "mean_inference_batch": 1.1764705882352942,
+    "max_inference_batch": 2,
+    "inference_seconds": 1.1801541789900512,
+    "worker_processes": 2,
+    "packed_trajectories": true,
+    "replay_snapshots_reused": 20,
+    "inference_device_requests": {
+      "cuda:0": 20
+    }
+  },
+  "optimizer_steps_before": 3840,
+  "optimizer_steps_after": 3844,
+  "checkpoint_reload_exact": true,
+  "delivery_checkpoint_unchanged": true,
+  "stats": {
+    "version": 961,
+    "optimizer_steps": 4,
+    "total_optimizer_steps": 3844,
+    "initial_replay_error": 1.33514404296875e-05,
+    "initial_replay_numerical_kl": 4.968489409384201e-12,
+    "initial_replay_roundoff_outliers": 0,
+    "replay_oom_retries": 0,
+    "replay_microbatch_sizes": [
+      10,
+      10
+    ],
+    "mean_weighted_loss": -0.019623346161097288,
+    "maximum_kl": 0.00015951395034790038,
+    "gradient_norm": 0.004646685440093279,
+    "episodes": 2,
+    "decisions": 20,
+    "training_input_cache": [
+      {
+        "tensor_bytes": 53984,
+        "hits": 12,
+        "misses": 4,
+        "packed_array_bytes": 53984,
+        "actor_tensor_bytes": 313422,
+        "actor_cache_hits": 27
+      },
+      {
+        "tensor_bytes": 54740,
+        "hits": 12,
+        "misses": 4,
+        "packed_array_bytes": 54740,
+        "actor_tensor_bytes": 313408,
+        "actor_cache_hits": 27
+      }
+    ],
+    "seconds": 1.3692502490011975
+  },
+  "scope": "Bounded rollout/update/save/reload acceptance, not long-run convergence or quality validation"
+}

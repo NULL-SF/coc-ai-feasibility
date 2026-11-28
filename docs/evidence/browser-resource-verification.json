@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "pages": [
+    {
+      "page": "original.html",
+      "static_failed": [],
+      "javascript_exceptions": [],
+      "title": "部落冲突 · 原版战斗实验室"
+    },
+    {
+      "page": "configuration.html",
+      "static_failed": [],
+      "javascript_exceptions": [],
+      "title": "配兵与布阵 · 战斗实验室"
+    },
+    {
+      "page": "editor.html",
+      "static_failed": [],
+      "javascript_exceptions": [],
+      "title": "原版布阵组件"
+    },
+    {
+      "page": "ai-replays.html",
+      "static_failed": [],
+      "javascript_exceptions": [],
+      "title": "AI 模型对局回放"
+    },
+    {
+      "page": "unified-training.html",
+      "static_failed": [],
+      "javascript_exceptions": [],
+      "title": "统一三头 · 2048步训练"
+    }
+  ],
+  "native_frame_required": false,
+  "scope": "Static resource and JS initialization checks; first native frame additionally required only with --require-native"
+}

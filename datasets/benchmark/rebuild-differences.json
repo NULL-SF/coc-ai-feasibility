@@ -1,0 +1,450 @@
+[
+  {
+    "id": "92148e6c725b175f2a3c5453",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000001,
+          null,
+          107000001,
+          107000001,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          107000001,
+          107000001,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          107000000,
+          107000001,
+          107000001,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_1",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_3",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_10",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_3",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_9",
+        "frozen": null,
+        "rebuilt": 107000001
+      }
+    ]
+  },
+  {
+    "id": "3fac8e57371b36a3efc0dbc8",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      }
+    ]
+  },
+  {
+    "id": "1c0c788870df104c2cc8e061",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000000,
+          null,
+          107000001,
+          null,
+          null,
+          null,
+          107000001,
+          null,
+          null,
+          null,
+          null,
+          null,
+          107000000
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_12",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000001
+      }
+    ]
+  },
+  {
+    "id": "f893afd1fd8ecd8d13a85074",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000000,
+          null,
+          107000001,
+          107000000,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          null,
+          107000000,
+          107000000,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_2",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_3",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_3",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      }
+    ]
+  },
+  {
+    "id": "6cbfca163b6b9dbf00ff6e7e",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000001,
+          null,
+          107000001,
+          107000000,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          107000001,
+          107000001,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          107000000,
+          107000001,
+          107000001,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_1",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_3",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_10",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_3",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_9",
+        "frozen": null,
+        "rebuilt": 107000001
+      }
+    ]
+  },
+  {
+    "id": "6c221d1e3d178c215457a9cc",
+    "differences": [
+      {
+        "path": "/layout/buildings/0/current_guardians",
+        "frozen": [
+          107000000,
+          null,
+          107000001,
+          107000000,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/current_guardians_draft",
+        "frozen": [
+          null,
+          null,
+          107000000,
+          107000000,
+          null,
+          null,
+          107000000,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rebuilt": null
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_2",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_3",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardiansDraft_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_0",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_2",
+        "frozen": null,
+        "rebuilt": 107000001
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_3",
+        "frozen": null,
+        "rebuilt": 107000000
+      },
+      {
+        "path": "/layout/buildings/0/m_currentGuardians_6",
+        "frozen": null,
+        "rebuilt": 107000000
+      }
+    ]
+  }
+]

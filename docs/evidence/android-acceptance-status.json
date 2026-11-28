@@ -1,0 +1,11 @@
+{
+  "checked_at": 1795897506.702545,
+  "passed": true,
+  "backend": "Restored Android AVD on KVM, software GLES rendering",
+  "boot_completed": true,
+  "native_frame_and_browser_interaction_passed": true,
+  "editor_passed": true,
+  "scope": "Original native frame, browser deployment with native success, pause/single-step, editor create/input/cancel/export/fit. Detailed records stored beside this file.",
+  "earlier_software_attempt": "Software-only VM startup failed in Android system services; supported path requires working KVM.",
+  "host_requirement": "Linux x86_64, user/network namespaces for CPU/Bionic; /dev/kvm access for Android VM."
+}

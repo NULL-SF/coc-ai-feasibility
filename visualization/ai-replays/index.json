@@ -1,0 +1,473 @@
+{
+  "replays": [
+    {
+      "id": "typed-gru-v255-train-63273f75d36b5d5b1ab462eb-64178",
+      "title": "GRU · 第255轮 · 训练集 · TH11_19",
+      "townhall": 11,
+      "layout_id": "63273f75d36b5d5b1ab462eb",
+      "split": "train",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-gru-fresh-20261121-direct",
+      "checkpoint_version": 255,
+      "evaluation_version": 255,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 69,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 6976,
+      "command_count": 35,
+      "decisions": 45,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 69,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 6976,
+        "exact_outcome_match": true,
+        "command_count": 35,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "action_contract": "official-actions-v3-compatible"
+    },
+    {
+      "id": "typed-transformer-v256-validation-6a5f4db5357ec434e2ec2b67-64385",
+      "title": "TRANSFORMER · 第256轮 · 检测集 · TH11_09",
+      "townhall": 11,
+      "layout_id": "6a5f4db5357ec434e2ec2b67",
+      "split": "validation",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-transformer-fresh-20261121-direct",
+      "checkpoint_version": 256,
+      "evaluation_version": 256,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 64,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 7268,
+      "command_count": 34,
+      "decisions": 26,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 64,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 7268,
+        "exact_outcome_match": true,
+        "command_count": 34,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "action_contract": "official-actions-v3-compatible"
+    },
+    {
+      "id": "typed-transformer-v255-train-14ff76429fb286ea7e081f49-64343",
+      "title": "TRANSFORMER · 第255轮 · 训练集 · TH11_15",
+      "townhall": 11,
+      "layout_id": "14ff76429fb286ea7e081f49",
+      "split": "train",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-transformer-fresh-20261121-direct",
+      "checkpoint_version": 255,
+      "evaluation_version": 255,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 90,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 5686,
+      "command_count": 35,
+      "decisions": 32,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 90,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 5686,
+        "exact_outcome_match": true,
+        "command_count": 35,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "action_contract": "official-actions-v3-compatible"
+    },
+    {
+      "id": "typed-transformer-v255-train-bb2611c8905a9509af62cbdf-64300",
+      "title": "TRANSFORMER · 第255轮 · 训练集 · TH11_12",
+      "townhall": 11,
+      "layout_id": "bb2611c8905a9509af62cbdf",
+      "split": "train",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-transformer-fresh-20261121-direct",
+      "checkpoint_version": 255,
+      "evaluation_version": 255,
+      "recorded_outcome": {
+        "stars": 2,
+        "destruction": 99,
+        "ended": true,
+        "remaining_native": 67,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 7084,
+      "command_count": 35,
+      "decisions": 35,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 2,
+          "destruction": 99,
+          "ended": true,
+          "remaining_native": 67,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 7084,
+        "exact_outcome_match": true,
+        "command_count": 35,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "action_contract": "official-actions-v3-compatible"
+    }
+  ],
+  "note": "统一模型高本验证集三星精选及历史回放；各回放分别标注来源和原版 CPU 复演结果。",
+  "archived_replays": [
+    {
+      "id": "unified-v192-th17-a5c4df03c86d79e901dccf85",
+      "title": "统一模型 · 17本三星 · TH17_12 · 验证集 · 模型第192批",
+      "townhall": 17,
+      "layout_id": "a5c4df03c86d79e901dccf85",
+      "split": "validation",
+      "suite": "unified-high-three-star",
+      "source_run": "runs/unified-three-heads-tick-v2-4096-fresh-20261122",
+      "checkpoint_version": 192,
+      "evaluation_version": 192,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 109,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 4464,
+      "command_count": 42,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 418,
+        "nonwall_buildings": 93
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 109,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 4464,
+        "exact_outcome_match": true,
+        "command_count": 42,
+        "rejected_commands": 0
+      },
+      "scope": "Selected new validation-set episode from frozen checkpoint; original command ticks replayed.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "unified-v192-th16-39f3fb583fb796bab32d2be9",
+      "title": "统一模型 · 16本三星 · TH16_3 · 验证集 · 模型第192批",
+      "townhall": 16,
+      "layout_id": "39f3fb583fb796bab32d2be9",
+      "split": "validation",
+      "suite": "unified-high-three-star",
+      "source_run": "runs/unified-three-heads-tick-v2-4096-fresh-20261122",
+      "checkpoint_version": 192,
+      "evaluation_version": 192,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 109,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 4506,
+      "command_count": 37,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 417,
+        "nonwall_buildings": 92
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 109,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 4506,
+        "exact_outcome_match": true,
+        "command_count": 37,
+        "rejected_commands": 0
+      },
+      "scope": "Selected new validation-set episode from frozen checkpoint; original command ticks replayed.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "unified-v192-th16-e1bac37bc330ddc418e1f622",
+      "title": "统一模型 · 16本三星 · TH16_28 · 验证集 · 模型第192批",
+      "townhall": 16,
+      "layout_id": "e1bac37bc330ddc418e1f622",
+      "split": "validation",
+      "suite": "unified-high-three-star",
+      "source_run": "runs/unified-three-heads-tick-v2-4096-fresh-20261122",
+      "checkpoint_version": 192,
+      "evaluation_version": 192,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 117,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 4000,
+      "command_count": 36,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 417,
+        "nonwall_buildings": 92
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 117,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 4000,
+        "exact_outcome_match": true,
+        "command_count": 36,
+        "rejected_commands": 0
+      },
+      "scope": "Selected new validation-set episode from frozen checkpoint; original command ticks replayed.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "typed-gru-v248-validation-6a5f4db5357ec434e2ec2b67-62293",
+      "title": "GRU · 第248轮 · 检测集 · TH11_09",
+      "townhall": 11,
+      "layout_id": "6a5f4db5357ec434e2ec2b67",
+      "split": "validation",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-gru-fresh-20261121-direct",
+      "checkpoint_version": 248,
+      "evaluation_version": 248,
+      "recorded_outcome": {
+        "stars": 3,
+        "destruction": 100,
+        "ended": true,
+        "remaining_native": 85,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 5960,
+      "command_count": 36,
+      "decisions": 44,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 3,
+          "destruction": 100,
+          "ended": true,
+          "remaining_native": 85,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 5960,
+        "exact_outcome_match": true,
+        "command_count": 36,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "typed-gru-v240-validation-44355603bd4b37b80fd73891-60220",
+      "title": "GRU · 第240轮 · 检测集 · TH11_02",
+      "townhall": 11,
+      "layout_id": "44355603bd4b37b80fd73891",
+      "split": "validation",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-gru-fresh-20261121-direct",
+      "checkpoint_version": 240,
+      "evaluation_version": 240,
+      "recorded_outcome": {
+        "stars": 2,
+        "destruction": 99,
+        "ended": true,
+        "remaining_native": 0,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 11251,
+      "command_count": 36,
+      "decisions": 38,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 2,
+          "destruction": 99,
+          "ended": true,
+          "remaining_native": 0,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 11251,
+        "exact_outcome_match": true,
+        "command_count": 36,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "typed-gru-v254-train-5d5c2abe45050b17cb55a431-64030",
+      "title": "GRU · 第254轮 · 训练集 · TH11_1",
+      "townhall": 11,
+      "layout_id": "5d5c2abe45050b17cb55a431",
+      "split": "train",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-gru-fresh-20261121-direct",
+      "checkpoint_version": 254,
+      "evaluation_version": 254,
+      "recorded_outcome": {
+        "stars": 2,
+        "destruction": 99,
+        "ended": true,
+        "remaining_native": 33,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 9204,
+      "command_count": 36,
+      "decisions": 41,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 2,
+          "destruction": 99,
+          "ended": true,
+          "remaining_native": 33,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 9204,
+        "exact_outcome_match": true,
+        "command_count": 36,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    },
+    {
+      "id": "typed-transformer-v256-validation-44355603bd4b37b80fd73891-64352",
+      "title": "TRANSFORMER · 第256轮 · 检测集 · TH11_02",
+      "townhall": 11,
+      "layout_id": "44355603bd4b37b80fd73891",
+      "split": "validation",
+      "suite": "typed-memory-final-high-destruction",
+      "source_run": "runs/attack-model-research-20261119-max/fixed-army-anchors/typed-memory-transformer-fresh-20261121-direct",
+      "checkpoint_version": 256,
+      "evaluation_version": 256,
+      "recorded_outcome": {
+        "stars": 2,
+        "destruction": 98,
+        "ended": true,
+        "remaining_native": 75,
+        "source": "native-stars-d87540-damage-1d0-timer-105c410"
+      },
+      "recorded_ticks": 6616,
+      "command_count": 36,
+      "decisions": 34,
+      "layout_details": {
+        "kind": "test",
+        "buildings": 389,
+        "nonwall_buildings": 89
+      },
+      "verification": {
+        "backend": "host-bionic",
+        "outcome": {
+          "stars": 2,
+          "destruction": 98,
+          "ended": true,
+          "remaining_native": 75,
+          "source": "native-stars-d87540-damage-1d0-timer-105c410"
+        },
+        "ticks": 6616,
+        "exact_outcome_match": true,
+        "command_count": 36,
+        "rejected_commands": 0
+      },
+      "scope": "Actual recent training/validation journal; ordinary home layouts; original command ticks and fixed army retained.",
+      "incompatible_reason": "援军旗帜与攻城器械共享一次部署机会，不能重复或混合部署",
+      "action_contract": "pre-v3"
+    }
+  ]
+}

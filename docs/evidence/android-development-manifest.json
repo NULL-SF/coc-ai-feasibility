@@ -1,0 +1,51 @@
+{
+  "created_at": 1795889275.6291084,
+  "archive": "android-development.tar.gz",
+  "bytes": 8065465826,
+  "sha256": "e45a037cb1ec967eb2bbce2b0a1c7be963ac7a1641a5642badf55f4c6f4c7652",
+  "roots": [
+    "android-runtime/avd",
+    "android-runtime/sdk",
+    "android-runtime/ndk",
+    "android-runtime/activity-host",
+    "android-runtime/apk-host-tools",
+    "android-runtime/art-host",
+    "android-runtime/android_native_host",
+    "android-runtime/android_render_host",
+    "android-runtime/android-api-stubs.jar",
+    "apk-samples/international-18.647.5.apk"
+  ],
+  "excluded": "Transient *.lock entries only. Android ADB private keys outside this project are not archived.",
+  "restore": "Extract at project root. Set ANDROID_HOME=$PWD/android-runtime/sdk and ANDROID_AVD_HOME=$PWD/android-runtime/avd; update absolute path= entries in avd/*.ini and sdk/AVD paths in config.ini when moving machines.",
+  "verification": "tar/gzip integrity and SHA256 checked; restored KVM boot, original native browser frame and deployment, native editor export acceptance passed.",
+  "upload_parts": [
+    {
+      "name": "android-development.tar.gz.part000",
+      "bytes": 1992294400,
+      "sha256": "c91a6d358fa75e83833b8840ce9afe27efb238ea11eedb5e883e3635b1361073"
+    },
+    {
+      "name": "android-development.tar.gz.part001",
+      "bytes": 1992294400,
+      "sha256": "734a8efae61cbe5d5d302e852a8a6aa4ff1d7d6b7cab7291c02e398fb67cb780"
+    },
+    {
+      "name": "android-development.tar.gz.part002",
+      "bytes": 1992294400,
+      "sha256": "bda24f32974859e7a6302a4fe01c8b956ac07d83b535cb2be2d5dc9d547964d2"
+    },
+    {
+      "name": "android-development.tar.gz.part003",
+      "bytes": 1992294400,
+      "sha256": "09de7901d16c239540880f72c4a525a67f2d0fbb56d64164d9e76cc9954711e3"
+    },
+    {
+      "name": "android-development.tar.gz.part004",
+      "bytes": 96288226,
+      "sha256": "09fd62c3d868db0a20cc3be418e155be3ecbdc939bfec56dd20b36ad3fe1c455"
+    }
+  ],
+  "parts_concatenated_sha256_verified": true,
+  "reassemble": "cat android-development.tar.gz.part* > android-development.tar.gz",
+  "acceptance_record": "android-acceptance-status.json"
+}

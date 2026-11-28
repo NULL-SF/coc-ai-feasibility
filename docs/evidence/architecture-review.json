@@ -1,0 +1,2161 @@
+{
+  "created_at": 1795865833.9114165,
+  "series": [
+    {
+      "label": "修正 V2（完整旧头）",
+      "run": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125",
+      "color": "#235ba8",
+      "style": "-",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-0.json",
+          "sha256": "4f4931a0fb583f4b709d2f08b2dc6f9cea72013ab74bc29c4ddebfe2debaca14"
+        },
+        {
+          "batch": 32,
+          "stars": 1.359375,
+          "three": 4.6875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-32.json",
+          "sha256": "3ebe6e6f3f06f6c795ad011d20fa3f2bb0c3050f4e4c4a4699ce389d7159f8d7"
+        },
+        {
+          "batch": 64,
+          "stars": 1.5625,
+          "three": 3.125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-64.json",
+          "sha256": "0e2ed91b5a0d5e158ec7d5404d07dd683a9f51332eddda771c34bbe802109dfc"
+        },
+        {
+          "batch": 96,
+          "stars": 1.921875,
+          "three": 21.875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-96.json",
+          "sha256": "11f603cc80e328b0cc2bbc8b15d9d2993e41c4d0669d7523b984ca12498f0c6d"
+        },
+        {
+          "batch": 128,
+          "stars": 2.546875,
+          "three": 62.5,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-128.json",
+          "sha256": "4698ff09a7d90cea4dc288fc9780e2952e6405fd2545e6b489cce1ee5d914fa8"
+        },
+        {
+          "batch": 160,
+          "stars": 2.734375,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-160.json",
+          "sha256": "e9c1a9800683b21a14157a88a255621802d7ef647dd0671883a88a3c9d349004"
+        },
+        {
+          "batch": 192,
+          "stars": 2.78125,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-192.json",
+          "sha256": "b7bdae8ce696ea4d0026588d74f1ce9097277c9d182b5d0a3aeca5e35430becd"
+        },
+        {
+          "batch": 224,
+          "stars": 2.828125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-224.json",
+          "sha256": "af298e24bece36487122e0ad3db3a639e16c6528861c6601245c4d63a0c28dc7"
+        },
+        {
+          "batch": 256,
+          "stars": 2.796875,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-256.json",
+          "sha256": "d0b4a34a96ff2c25f58b0b8645dcd19621b1194a798da3911f2d139fcbad0053"
+        },
+        {
+          "batch": 288,
+          "stars": 2.765625,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-288.json",
+          "sha256": "e044d2330f76da9c0ad1160856225f6dca83ab0758444bf1f10fc5361194dccc"
+        },
+        {
+          "batch": 320,
+          "stars": 2.796875,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-320.json",
+          "sha256": "806a10e6e428e71f2f881ea8ee76993939f77aa0df61e760414c420c21c3399a"
+        },
+        {
+          "batch": 352,
+          "stars": 2.828125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-352.json",
+          "sha256": "6c3091bde143d6dd04536899aa577697f0c45f30c78fad16fc93ad211ab89ad4"
+        },
+        {
+          "batch": 384,
+          "stars": 2.765625,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-384.json",
+          "sha256": "b346517c3b77d5c2e4b9890a86a4ebeab7d83934aafdc5f73364455ef9826981"
+        },
+        {
+          "batch": 416,
+          "stars": 2.765625,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-416.json",
+          "sha256": "b95d932763cb61d82f329a65f573029aace27c04991d9c6795aaaca77a101d84"
+        },
+        {
+          "batch": 448,
+          "stars": 2.734375,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-448.json",
+          "sha256": "b61033d9dbcb7996abdb395a5d130cf4fd741864d26fe8d241c5f816568ff608"
+        },
+        {
+          "batch": 480,
+          "stars": 2.859375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-480.json",
+          "sha256": "68c585f8dc232669230d6fc754764b86dd4abd4661dd381d1113a3f15064a476"
+        },
+        {
+          "batch": 512,
+          "stars": 2.8125,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-512.json",
+          "sha256": "977fd5e2e7a5435dced8c5cbf7f8a5a519191569c97a73bb447f6f6fe85672f5"
+        },
+        {
+          "batch": 544,
+          "stars": 2.765625,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-544.json",
+          "sha256": "b766e41d2e8e8418d3a14480d0e1564f618fb5f9d51ee7f1f2c01bac558ec05a"
+        },
+        {
+          "batch": 576,
+          "stars": 2.703125,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-576.json",
+          "sha256": "544a5bb165925732368756f4cd6dd0f3ada750a3537c56b6672958426f374336"
+        },
+        {
+          "batch": 608,
+          "stars": 2.828125,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-608.json",
+          "sha256": "3cb7aae5faee563620fbc2fd38c104cbf46de41dd6c60cb52f144ea3091a95fc"
+        },
+        {
+          "batch": 640,
+          "stars": 2.84375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-640.json",
+          "sha256": "e280f7137964715939e339ca77a22b2c4cadf03d583a51938bb14a949bd67c48"
+        },
+        {
+          "batch": 672,
+          "stars": 2.734375,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-672.json",
+          "sha256": "e98775a98d4235e7d38bd175bd336e2c6f79c591027e1fa09550839d71907f10"
+        },
+        {
+          "batch": 704,
+          "stars": 2.921875,
+          "three": 92.1875,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-704.json",
+          "sha256": "523800106a0ef38b0bd3fe93672e2050a6b6c706ad7eab6080cd5da21a9bd53f"
+        },
+        {
+          "batch": 736,
+          "stars": 2.703125,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-736.json",
+          "sha256": "bd66cdc1c1e0c10e2a496e64a24980aa6fcd35ad844167e092b91617b40627a2"
+        },
+        {
+          "batch": 768,
+          "stars": 2.75,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-768.json",
+          "sha256": "05d3164c1522818146dd8052188ef6b6ec2b3352d41e72b2f3a66c6288f261d4"
+        },
+        {
+          "batch": 800,
+          "stars": 2.796875,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-800.json",
+          "sha256": "236750261646faec8436294f57f94975b40cee95139f21cb46cb09b6ee6a8d61"
+        },
+        {
+          "batch": 832,
+          "stars": 2.859375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-832.json",
+          "sha256": "e1163fd3f95426c097d085a1fb98c4407ff906f38b76f182ebf9a9b59bbd4525"
+        },
+        {
+          "batch": 864,
+          "stars": 2.84375,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-864.json",
+          "sha256": "d94a0b2e7d7a185448ac4dc1e17ecd97ee222ca2c32798b6e992c0a5653966bc"
+        },
+        {
+          "batch": 896,
+          "stars": 2.828125,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-896.json",
+          "sha256": "4ce398e77b43b5efaa2ceadfc73e9776a86fadf91aeb2592923eed74ffd8afac"
+        },
+        {
+          "batch": 928,
+          "stars": 2.9375,
+          "three": 93.75,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-928.json",
+          "sha256": "339b578ade95caf539958792fe75942a9d046c1ed54d833b8a90b2d5a7f698ec"
+        },
+        {
+          "batch": 960,
+          "stars": 2.953125,
+          "three": 95.3125,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-960.json",
+          "sha256": "492232168f7840051a2c2164db8c7479b552a3f997b0bf7d5b03b25c696d1a54"
+        },
+        {
+          "batch": 992,
+          "stars": 2.828125,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-992.json",
+          "sha256": "d426eb3bb1beef39cc96a3c28087a78378311ce1af81704414b3be70a5e3687b"
+        },
+        {
+          "batch": 1024,
+          "stars": 2.8125,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/unified-v2-corrected-rules-tick1-fp32-4096-fresh-20261125/evaluation-1024.json",
+          "sha256": "e0f32e711f03c7f387f68fa0ef3e3300c595bd4f2bb66a84f6cc1f418bf16173"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.5302734375
+        },
+        {
+          "batch": 64,
+          "stars": 1.4013671875
+        },
+        {
+          "batch": 96,
+          "stars": 1.794921875
+        },
+        {
+          "batch": 128,
+          "stars": 2.396484375
+        },
+        {
+          "batch": 160,
+          "stars": 2.5693359375
+        },
+        {
+          "batch": 192,
+          "stars": 2.712890625
+        },
+        {
+          "batch": 224,
+          "stars": 2.7490234375
+        },
+        {
+          "batch": 256,
+          "stars": 2.7529296875
+        },
+        {
+          "batch": 288,
+          "stars": 2.7529296875
+        },
+        {
+          "batch": 320,
+          "stars": 2.73046875
+        },
+        {
+          "batch": 352,
+          "stars": 2.7373046875
+        },
+        {
+          "batch": 384,
+          "stars": 2.775390625
+        },
+        {
+          "batch": 416,
+          "stars": 2.7060546875
+        },
+        {
+          "batch": 448,
+          "stars": 2.779296875
+        },
+        {
+          "batch": 480,
+          "stars": 2.8154296875
+        },
+        {
+          "batch": 512,
+          "stars": 2.77734375
+        },
+        {
+          "batch": 544,
+          "stars": 2.7626953125
+        },
+        {
+          "batch": 576,
+          "stars": 2.7431640625
+        },
+        {
+          "batch": 608,
+          "stars": 2.75390625
+        },
+        {
+          "batch": 640,
+          "stars": 2.7685546875
+        },
+        {
+          "batch": 672,
+          "stars": 2.8154296875
+        },
+        {
+          "batch": 704,
+          "stars": 2.7421875
+        },
+        {
+          "batch": 736,
+          "stars": 2.759765625
+        },
+        {
+          "batch": 768,
+          "stars": 2.791015625
+        },
+        {
+          "batch": 800,
+          "stars": 2.8125
+        },
+        {
+          "batch": 832,
+          "stars": 2.830078125
+        },
+        {
+          "batch": 864,
+          "stars": 2.8095703125
+        },
+        {
+          "batch": 896,
+          "stars": 2.8779296875
+        },
+        {
+          "batch": 928,
+          "stars": 2.8154296875
+        },
+        {
+          "batch": 960,
+          "stars": 2.8330078125
+        },
+        {
+          "batch": 992,
+          "stars": 2.8046875
+        },
+        {
+          "batch": 1024,
+          "stars": 2.82421875
+        }
+      ],
+      "missing_training_versions": [],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.84765625,
+          "three": 23.046875
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.7916666666666665,
+          "three": 81.07638888888889
+        },
+        "late": {
+          "complete": true,
+          "stars": 2.845486111111111,
+          "three": 85.9375
+        }
+      }
+    },
+    {
+      "label": "V2＋控制信息（旧头）",
+      "run": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126",
+      "color": "#25966a",
+      "style": "-",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-0.json",
+          "sha256": "4f4931a0fb583f4b709d2f08b2dc6f9cea72013ab74bc29c4ddebfe2debaca14"
+        },
+        {
+          "batch": 32,
+          "stars": 1.359375,
+          "three": 4.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-32.json",
+          "sha256": "3ebe6e6f3f06f6c795ad011d20fa3f2bb0c3050f4e4c4a4699ce389d7159f8d7"
+        },
+        {
+          "batch": 64,
+          "stars": 1.5625,
+          "three": 3.125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-64.json",
+          "sha256": "0e2ed91b5a0d5e158ec7d5404d07dd683a9f51332eddda771c34bbe802109dfc"
+        },
+        {
+          "batch": 96,
+          "stars": 2.03125,
+          "three": 23.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-96.json",
+          "sha256": "ffa54c961df76753cdd54321b2b4b7bb8d85c810eccb19d275737a6c808fd670"
+        },
+        {
+          "batch": 128,
+          "stars": 2.46875,
+          "three": 57.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-128.json",
+          "sha256": "9bf669c2730a958e904e26d8b6fc5e0bf97ad9b449ec13e3ebfca71cb8f6fcb6"
+        },
+        {
+          "batch": 160,
+          "stars": 2.671875,
+          "three": 71.875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-160.json",
+          "sha256": "3992ab42258d73cbe435670f15fed1a03ed407ba51c64290921638a3a9e6f241"
+        },
+        {
+          "batch": 192,
+          "stars": 2.765625,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-192.json",
+          "sha256": "a56b0bae3b4e63c51811bae28d722ffa782f8ad38f391b8e1b7efe53893547a0"
+        },
+        {
+          "batch": 224,
+          "stars": 2.734375,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-224.json",
+          "sha256": "3326c2f2909dca3d1ca36d37d3d5c418140f4611f55d55db3ce6377b9d5d5465"
+        },
+        {
+          "batch": 256,
+          "stars": 2.828125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-256.json",
+          "sha256": "ac03cfb9afba085fab33da474453aa448878c6f055b64485c639e84ccf5c062b"
+        },
+        {
+          "batch": 288,
+          "stars": 2.78125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-288.json",
+          "sha256": "91026ba98e12c2b3164066b8c30dcf572276d8a31467945826e24c9d465b0e22"
+        },
+        {
+          "batch": 320,
+          "stars": 2.890625,
+          "three": 90.625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-320.json",
+          "sha256": "8b7722776ceb76c2167dbee621e4fbe0e071f2d35b2555bae6d3cf6a61c02aa8"
+        },
+        {
+          "batch": 352,
+          "stars": 2.84375,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-352.json",
+          "sha256": "4f216e8d3c4490f5ef9806be40d278904f3e5823162763fb49d5d91acc58b315"
+        },
+        {
+          "batch": 384,
+          "stars": 2.921875,
+          "three": 92.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-384.json",
+          "sha256": "78057391fe56fa5b4f171dbe13edaf6ddee35ad7ff9e0f90cd39d1457e8971b8"
+        },
+        {
+          "batch": 416,
+          "stars": 2.90625,
+          "three": 90.625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-416.json",
+          "sha256": "a925332ede5633e916503411d4bbc8fb8b141b1e308b80547f5c1a6090bdb90e"
+        },
+        {
+          "batch": 448,
+          "stars": 2.78125,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-448.json",
+          "sha256": "2d1c58f628f20c172dc2755d03b6a7e0c54ae84dda5e55bbaa576f1ea57206ee"
+        },
+        {
+          "batch": 480,
+          "stars": 2.90625,
+          "three": 92.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-480.json",
+          "sha256": "bcb343b85321175dfd8bd35ab14e4d64c304d08a5b55824beb28ae6239bc33e3"
+        },
+        {
+          "batch": 512,
+          "stars": 2.796875,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-512.json",
+          "sha256": "19d1c0af4c16dae4334f97114d6295f12c1417ff4bb4f2935dd3a7221f98d218"
+        },
+        {
+          "batch": 544,
+          "stars": 2.828125,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-544.json",
+          "sha256": "e9d6de1761e5bd0d2310816a92188dfa41ba0dfc792288c02e73c502b2b7d5ad"
+        },
+        {
+          "batch": 576,
+          "stars": 2.765625,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-576.json",
+          "sha256": "374b09ce47f4e7654b197f3579e5632b4e4453577123ea64262c7a907bdfcaba"
+        },
+        {
+          "batch": 608,
+          "stars": 2.71875,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-608.json",
+          "sha256": "47de99e7cf1083bfacbb891eb3048263b69b25c124e6684849d4370a30dec80d"
+        },
+        {
+          "batch": 640,
+          "stars": 2.84375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-640.json",
+          "sha256": "74d76e8aa3fbe81db5ae8e8127056c946a90bdab9eaac7fdcb4d75dcda485a19"
+        },
+        {
+          "batch": 672,
+          "stars": 2.8125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-672.json",
+          "sha256": "8cea661ac3d611409f27eca14a1d8f1ab20ac8661f50e150fef72b4c2d2ba4c4"
+        },
+        {
+          "batch": 704,
+          "stars": 2.875,
+          "three": 90.625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-704.json",
+          "sha256": "a51e4a46b6ed44ba9163de86f5cf14fcc64e59178b689ba44548f4695f874ee1"
+        },
+        {
+          "batch": 736,
+          "stars": 2.828125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-736.json",
+          "sha256": "524368e9773ac1dc58a45be9e2bdd3bf8f567f508211e2392832274f3b2ca95a"
+        },
+        {
+          "batch": 768,
+          "stars": 2.859375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-768.json",
+          "sha256": "007c9bb05c2692ef0df53f35e2f4594fadabaeff33292097da864a1edbf0fedc"
+        },
+        {
+          "batch": 800,
+          "stars": 2.84375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-800.json",
+          "sha256": "b4412e738a4e7afe95f6cb6cadb0781608fad343c8340b26d6153d3788243dfd"
+        },
+        {
+          "batch": 832,
+          "stars": 2.796875,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-832.json",
+          "sha256": "0c345bf4659db96be30380a7e34c6f97d02ba34fc5ce92e948e0fd6cecf9e4e7"
+        },
+        {
+          "batch": 864,
+          "stars": 2.8125,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-864.json",
+          "sha256": "6cec1f8048227ecb4f632dbf0afcb4cc7b44996d50641500d5c705201c40c199"
+        },
+        {
+          "batch": 896,
+          "stars": 2.890625,
+          "three": 89.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-896.json",
+          "sha256": "9d67c77c5d4295661c15a7bf603003e130f9bde5c4fbae9364b0e0873e5cf553"
+        },
+        {
+          "batch": 928,
+          "stars": 2.78125,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-928.json",
+          "sha256": "3fca3a9b9785c6ce9caa287090df2d6080c65dda47228749e5ed93ac5487d9b0"
+        },
+        {
+          "batch": 960,
+          "stars": 2.84375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-960.json",
+          "sha256": "047515b18be4ba05e1c0b3fc3aace25ff560ab0f7cd0680bb272bfeb6c552028"
+        },
+        {
+          "batch": 992,
+          "stars": 2.84375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-992.json",
+          "sha256": "cfc2c66ee416f3a9dc917decf8a3c66bfb3b3fe8104c27922dd67c0bb78d1687"
+        },
+        {
+          "batch": 1024,
+          "stars": 2.765625,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-control-addback-tick1-fp32-4096-fresh-20261126/evaluation-1024.json",
+          "sha256": "2e4a5e36e453cf8228b9cfbdbf508da0fc66e7f2c41c1339c50afd309b0b73b7"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.5302734375
+        },
+        {
+          "batch": 64,
+          "stars": 1.4013671875
+        },
+        {
+          "batch": 96,
+          "stars": 1.8271484375
+        },
+        {
+          "batch": 128,
+          "stars": 2.3623046875
+        },
+        {
+          "batch": 160,
+          "stars": 2.595703125
+        },
+        {
+          "batch": 192,
+          "stars": 2.685546875
+        },
+        {
+          "batch": 224,
+          "stars": 2.7392578125
+        },
+        {
+          "batch": 256,
+          "stars": 2.740234375
+        },
+        {
+          "batch": 288,
+          "stars": 2.7392578125
+        },
+        {
+          "batch": 320,
+          "stars": 2.845703125
+        },
+        {
+          "batch": 352,
+          "stars": 2.80859375
+        },
+        {
+          "batch": 384,
+          "stars": 2.8251953125
+        },
+        {
+          "batch": 416,
+          "stars": 2.80859375
+        },
+        {
+          "batch": 448,
+          "stars": 2.80859375
+        },
+        {
+          "batch": 480,
+          "stars": 2.849609375
+        },
+        {
+          "batch": 512,
+          "stars": 2.828125
+        },
+        {
+          "batch": 544,
+          "stars": 2.716796875
+        },
+        {
+          "batch": 576,
+          "stars": 2.7978515625
+        },
+        {
+          "batch": 608,
+          "stars": 2.814453125
+        },
+        {
+          "batch": 640,
+          "stars": 2.826171875
+        },
+        {
+          "batch": 672,
+          "stars": 2.79296875
+        },
+        {
+          "batch": 704,
+          "stars": 2.76953125
+        },
+        {
+          "batch": 736,
+          "stars": 2.7861328125
+        },
+        {
+          "batch": 768,
+          "stars": 2.810546875
+        },
+        {
+          "batch": 800,
+          "stars": 2.8056640625
+        },
+        {
+          "batch": 832,
+          "stars": 2.8017578125
+        },
+        {
+          "batch": 864,
+          "stars": 2.76953125
+        },
+        {
+          "batch": 896,
+          "stars": 2.85546875
+        },
+        {
+          "batch": 928,
+          "stars": 2.8076171875
+        },
+        {
+          "batch": 960,
+          "stars": 2.791015625
+        },
+        {
+          "batch": 992,
+          "stars": 2.783203125
+        },
+        {
+          "batch": 1024,
+          "stars": 2.80078125
+        }
+      ],
+      "missing_training_versions": [],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.85546875,
+          "three": 22.265625
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.8506944444444446,
+          "three": 86.11111111111111
+        },
+        "late": {
+          "complete": true,
+          "stars": 2.826388888888889,
+          "three": 84.89583333333333
+        }
+      }
+    },
+    {
+      "label": "V2＋控制＋数值三特征（旧头）",
+      "run": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127",
+      "color": "#e48729",
+      "style": "-",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-0.json",
+          "sha256": "4f4931a0fb583f4b709d2f08b2dc6f9cea72013ab74bc29c4ddebfe2debaca14"
+        },
+        {
+          "batch": 32,
+          "stars": 1.359375,
+          "three": 4.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-32.json",
+          "sha256": "3ebe6e6f3f06f6c795ad011d20fa3f2bb0c3050f4e4c4a4699ce389d7159f8d7"
+        },
+        {
+          "batch": 64,
+          "stars": 1.609375,
+          "three": 6.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-64.json",
+          "sha256": "14dcdb8981a3daa68e9b1110df7af51d6b97143f6f74c227f56713f2186aa9a8"
+        },
+        {
+          "batch": 96,
+          "stars": 1.828125,
+          "three": 20.3125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-96.json",
+          "sha256": "8f6d3b5f74ba09049a75e4bf5069f4746f89725d32b051b9675216d606591b21"
+        },
+        {
+          "batch": 128,
+          "stars": 2.5,
+          "three": 59.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-128.json",
+          "sha256": "48335a737a8c8b0576fd73aae5c33b9c53ebda0fc7a67087a914490e15bd96d1"
+        },
+        {
+          "batch": 160,
+          "stars": 2.765625,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-160.json",
+          "sha256": "52912d6b84d7b049089c85edf2b605d1452c9a08c2b5ea55baf9f914cca1cec5"
+        },
+        {
+          "batch": 192,
+          "stars": 2.84375,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-192.json",
+          "sha256": "4b849ce6e6723ff87cf4c24b33323d40cf032d42c49e585018fa9587820d82e1"
+        },
+        {
+          "batch": 224,
+          "stars": 2.84375,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-224.json",
+          "sha256": "53c29f404bfe06a0af4cf1ad334da068d1d8ad07fc31e47cc20b1a0f5ee77002"
+        },
+        {
+          "batch": 256,
+          "stars": 2.765625,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-256.json",
+          "sha256": "bfb3653ffc78abcb1a321a6c2351511da9e89e186b3c78740869544793e826a4"
+        },
+        {
+          "batch": 288,
+          "stars": 2.71875,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-288.json",
+          "sha256": "6dbb0bf3f2009bf5f9f5236de702389a778a754a87bfbdd5f31b0074517c51a4"
+        },
+        {
+          "batch": 320,
+          "stars": 2.796875,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-320.json",
+          "sha256": "dfe31cabd7fdcb4645858a0fd4f65b3b48e01cc4bd11588a7930c8f81982ddd5"
+        },
+        {
+          "batch": 352,
+          "stars": 2.890625,
+          "three": 89.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-352.json",
+          "sha256": "96808a0f31774c04fd0a04ecbc0814a45a5884ec82f82b5f8928ff9c33e7ccf0"
+        },
+        {
+          "batch": 384,
+          "stars": 2.765625,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-384.json",
+          "sha256": "9f1c46b25283836023d31f01be33281fcced0d3ece095fab7edbb872d7770ccc"
+        },
+        {
+          "batch": 416,
+          "stars": 2.84375,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-416.json",
+          "sha256": "18648e96f94f17339213f925dc529586732c74cb0bed81b5a9f56af1cd3b7ce3"
+        },
+        {
+          "batch": 448,
+          "stars": 2.890625,
+          "three": 89.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-448.json",
+          "sha256": "b39f0044a7237a0ab7a201927a3fb7c182d8ae70dd311394771ff130821d948e"
+        },
+        {
+          "batch": 480,
+          "stars": 2.734375,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-480.json",
+          "sha256": "c9ae15731c85d8759c0696b8db932351dcafc0fac13a114c4a091f4037affd36"
+        },
+        {
+          "batch": 512,
+          "stars": 2.78125,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-512.json",
+          "sha256": "8ee87e0ccd26227351716b6abe773e9a8857e2f5545dd1ce16f8b6010caa5a93"
+        },
+        {
+          "batch": 544,
+          "stars": 2.796875,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-544.json",
+          "sha256": "9a0b15b585d6ee1e5b83eaa3ac1821cc2befe9d38ff99ba7caf9838946a25ee6"
+        },
+        {
+          "batch": 576,
+          "stars": 2.703125,
+          "three": 73.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-576.json",
+          "sha256": "35dc4bd7c96fff0b5d179952244149523f09f4041c78a43cb66a6fe4de5e7ada"
+        },
+        {
+          "batch": 608,
+          "stars": 2.71875,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-608.json",
+          "sha256": "4ff9f5d24425ebf1d6029227f768c60a2a3dd95abca17414a2f5d3f9189e964e"
+        },
+        {
+          "batch": 640,
+          "stars": 2.828125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-640.json",
+          "sha256": "56769981f5702fb5ca0cae27bd16c4204b75878951e919344136ea32ad9bd059"
+        },
+        {
+          "batch": 672,
+          "stars": 2.84375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-672.json",
+          "sha256": "edfb4f30e86acb6ef5c8f3d6103cfd04a6d6db641660eb304802baff2ca2d8ef"
+        },
+        {
+          "batch": 704,
+          "stars": 2.828125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-704.json",
+          "sha256": "5416a8341b98a7ca76cffbb164e249ba188c822ebbf5f0a62362b728249724f3"
+        },
+        {
+          "batch": 736,
+          "stars": 2.84375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-736.json",
+          "sha256": "77a19272ca098a53c50f363b282b93508bdcc8eb1d24a628d2c10aa7f07fec7d"
+        },
+        {
+          "batch": 768,
+          "stars": 2.765625,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-768.json",
+          "sha256": "56376d32f0f1c741daf23c38ca66ff96b4d543617a6652c0ae69cbe0b1907610"
+        },
+        {
+          "batch": 800,
+          "stars": 2.75,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-800.json",
+          "sha256": "5cfc75a929512b440652bc8aa334154bfcebda0d93131ac153157c4e0444138b"
+        },
+        {
+          "batch": 832,
+          "stars": 2.859375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-832.json",
+          "sha256": "566a20334f4947c52a0bc71c91fb62f896144af2593d518599a230d4910e3800"
+        },
+        {
+          "batch": 864,
+          "stars": 2.859375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-864.json",
+          "sha256": "da280de916a49988e9cbc119f4c23d9940694e7b9ba7bac41b4284092fe6a6f5"
+        },
+        {
+          "batch": 896,
+          "stars": 2.75,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-896.json",
+          "sha256": "789ddbc606ee24f8b00965ef043b9ab7eb89f56dd7c15362112d0759a1ed817d"
+        },
+        {
+          "batch": 928,
+          "stars": 2.765625,
+          "three": 79.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-928.json",
+          "sha256": "c1e7bcc95da752cb1d28a723168422ac806e68d4214ec711736680ed36c32471"
+        },
+        {
+          "batch": 960,
+          "stars": 2.796875,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-960.json",
+          "sha256": "331969506802347a32186d3e4afb8e594a30bfb29732309c9b279b9999534e56"
+        },
+        {
+          "batch": 992,
+          "stars": 2.78125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-992.json",
+          "sha256": "4c87e02209548dfd45063065a03ce0108b970beeded3a9b36de92cf4b341ce88"
+        },
+        {
+          "batch": 1024,
+          "stars": 2.890625,
+          "three": 90.625,
+          "source": "${PROJECT_ROOT}/runs/v2-legacy-numeric3-residual-control-tick1-fp32-4096-fresh-20261127/evaluation-1024.json",
+          "sha256": "0b9f9df773466d985006f67aee1ac0c3cfbd90786eec9b89a74b841721309939"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.5302734375
+        },
+        {
+          "batch": 64,
+          "stars": 1.4052734375
+        },
+        {
+          "batch": 96,
+          "stars": 1.6650390625
+        },
+        {
+          "batch": 128,
+          "stars": 2.2900390625
+        },
+        {
+          "batch": 160,
+          "stars": 2.5185546875
+        },
+        {
+          "batch": 192,
+          "stars": 2.6962890625
+        },
+        {
+          "batch": 224,
+          "stars": 2.73046875
+        },
+        {
+          "batch": 256,
+          "stars": 2.7451171875
+        },
+        {
+          "batch": 288,
+          "stars": 2.7626953125
+        },
+        {
+          "batch": 320,
+          "stars": 2.77734375
+        },
+        {
+          "batch": 352,
+          "stars": 2.7802734375
+        },
+        {
+          "batch": 384,
+          "stars": 2.8203125
+        },
+        {
+          "batch": 416,
+          "stars": 2.7216796875
+        },
+        {
+          "batch": 448,
+          "stars": 2.7548828125
+        },
+        {
+          "batch": 480,
+          "stars": 2.8046875
+        },
+        {
+          "batch": 512,
+          "stars": 2.7724609375
+        },
+        {
+          "batch": 544,
+          "stars": 2.814453125
+        },
+        {
+          "batch": 576,
+          "stars": 2.7373046875
+        },
+        {
+          "batch": 608,
+          "stars": 2.79296875
+        },
+        {
+          "batch": 640,
+          "stars": 2.8359375
+        },
+        {
+          "batch": 672,
+          "stars": 2.814453125
+        },
+        {
+          "batch": 704,
+          "stars": 2.8447265625
+        },
+        {
+          "batch": 736,
+          "stars": 2.7626953125
+        },
+        {
+          "batch": 768,
+          "stars": 2.7880859375
+        },
+        {
+          "batch": 800,
+          "stars": 2.7998046875
+        },
+        {
+          "batch": 832,
+          "stars": 2.8515625
+        },
+        {
+          "batch": 864,
+          "stars": 2.7978515625
+        },
+        {
+          "batch": 896,
+          "stars": 2.86328125
+        },
+        {
+          "batch": 928,
+          "stars": 2.8232421875
+        },
+        {
+          "batch": 960,
+          "stars": 2.81640625
+        },
+        {
+          "batch": 992,
+          "stars": 2.8154296875
+        },
+        {
+          "batch": 1024,
+          "stars": 2.8203125
+        }
+      ],
+      "missing_training_versions": [],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.82421875,
+          "three": 22.65625
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.798611111111111,
+          "three": 81.94444444444444
+        },
+        "late": {
+          "complete": true,
+          "stars": 2.8020833333333335,
+          "three": 82.98611111111111
+        }
+      }
+    },
+    {
+      "label": "V2 编码＋V3 头＋控制信息",
+      "run": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125",
+      "color": "#ad5c98",
+      "style": "--",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.53125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-0.json",
+          "sha256": "748104f203b1a9f6563e901bffe7f8ef2a23a84f8a6f19c9793edd6305ebf151"
+        },
+        {
+          "batch": 32,
+          "stars": 1.265625,
+          "three": 3.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-32.json",
+          "sha256": "4841b4e4e995109bedeba54b8eaf58ae977109b002ecd4cc7ea957fd42ded697"
+        },
+        {
+          "batch": 64,
+          "stars": 1.25,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-64.json",
+          "sha256": "cbeef97d567da834d000a895ee31e43c108bed8bf0fd306db4a1abc9f59d9de1"
+        },
+        {
+          "batch": 96,
+          "stars": 1.578125,
+          "three": 9.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-96.json",
+          "sha256": "be27d711fa779e7acc20b825e1d5902153f39fe321e19e584fe24a98d5b79961"
+        },
+        {
+          "batch": 128,
+          "stars": 2.15625,
+          "three": 39.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-128.json",
+          "sha256": "7de5eeba61a74c560c3fb7100a5ae2e7b573f6857c316826812f3f0ba21a521e"
+        },
+        {
+          "batch": 160,
+          "stars": 2.078125,
+          "three": 35.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-160.json",
+          "sha256": "183c04a03049bc9f77c7b0712aa4a0a501000b78fca185cf64c4f1b63c411783"
+        },
+        {
+          "batch": 192,
+          "stars": 2.15625,
+          "three": 42.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-192.json",
+          "sha256": "652ce912949065ba257713ff2b30fc5306d700d14bcae18791646399e80a5499"
+        },
+        {
+          "batch": 224,
+          "stars": 2.34375,
+          "three": 51.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-224.json",
+          "sha256": "ecc463b7a9efcd6cc3147b4a1789dc919a9921f811ac2663cf5da751e42e8c2a"
+        },
+        {
+          "batch": 256,
+          "stars": 2.234375,
+          "three": 46.875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-256.json",
+          "sha256": "9d2d8303340e36a6cb3138527e90d79f6559591d8cc60ddb0c558984175ebbd3"
+        },
+        {
+          "batch": 288,
+          "stars": 2.421875,
+          "three": 56.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-288.json",
+          "sha256": "df6a40566902d9b9b75aef95856b2b651989b2175ea278d94cf5e145123f9961"
+        },
+        {
+          "batch": 320,
+          "stars": 2.671875,
+          "three": 76.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-320.json",
+          "sha256": "2ba1135f3dfedfff575dc9cb7b4286d5798a77528d8dd122cf2d1858a203d5d7"
+        },
+        {
+          "batch": 352,
+          "stars": 2.703125,
+          "three": 73.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-352.json",
+          "sha256": "24b69ad35e28ff68504d1f393114d3794739c1991013ec130e160e3e4e26cf43"
+        },
+        {
+          "batch": 384,
+          "stars": 2.640625,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-384.json",
+          "sha256": "0eb6e295ea3306c826164654c2b345a4103371ca0b722e0995cb73bd7c16808b"
+        },
+        {
+          "batch": 416,
+          "stars": 2.78125,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-416.json",
+          "sha256": "0f4f1435a1c55da8e1d7760c7bf2bcaebd5f77ab0b03536cbd5bc317d2999c74"
+        },
+        {
+          "batch": 448,
+          "stars": 2.640625,
+          "three": 73.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-448.json",
+          "sha256": "891c67490eac3faa83e957123c2a759611b54721327a1a9ef8129138c117a9a3"
+        },
+        {
+          "batch": 480,
+          "stars": 2.796875,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-480.json",
+          "sha256": "f895adc4924c8f94f0d719e16e6c3e8b81b47b0e4ac9e64d09336978aaf69051"
+        },
+        {
+          "batch": 512,
+          "stars": 2.65625,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-512.json",
+          "sha256": "35226577ba62ffd8de2ce904b67be45daf49551c9fb5834fe6580ad33f6ff82d"
+        },
+        {
+          "batch": 544,
+          "stars": 2.828125,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-544.json",
+          "sha256": "b6841e5004db1be1991a539f8a6485efcb9bbab202cbffc0db21e7d5bc12be01"
+        },
+        {
+          "batch": 576,
+          "stars": 2.765625,
+          "three": 81.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-576.json",
+          "sha256": "5b83a25be1ad7b10bda1b3d24eb4863d66293ae6164b5d1bc5cdff0125e8c25c"
+        },
+        {
+          "batch": 608,
+          "stars": 2.671875,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-608.json",
+          "sha256": "e0d077478fd7d768fce00801362d8fcb2942cfc9213362c8a994cc222f7b0f5e"
+        },
+        {
+          "batch": 640,
+          "stars": 2.796875,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-640.json",
+          "sha256": "9391dcc21fb0ce3286228dacdff0e52833ce2f96b60957621a7e331fcb589de5"
+        },
+        {
+          "batch": 672,
+          "stars": 2.828125,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-672.json",
+          "sha256": "f30e591ed5dd8e60c0e97cca849adc8723ed94260e5545e61d220742a1cd1c2d"
+        },
+        {
+          "batch": 704,
+          "stars": 2.859375,
+          "three": 89.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-704.json",
+          "sha256": "3a7e7bccb878589e68a081a111fa4b6d1034f5b4034a4c237ea2e68ef6b48c8b"
+        },
+        {
+          "batch": 736,
+          "stars": 2.53125,
+          "three": 64.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-736.json",
+          "sha256": "a499c08ef10f9465ced4c8de3c88293645f23037b31574752a921a9d92c013aa"
+        },
+        {
+          "batch": 768,
+          "stars": 2.609375,
+          "three": 73.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-768.json",
+          "sha256": "64a597314a81627b18cabc81ca208b452d462eabcfd092367d3dc19d686031d2"
+        },
+        {
+          "batch": 800,
+          "stars": 2.8125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-800.json",
+          "sha256": "6f47a6bc88d66bc46d7094d03fc77496ae1e7375924811a277d27d9b573c5f19"
+        },
+        {
+          "batch": 832,
+          "stars": 2.71875,
+          "three": 78.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-832.json",
+          "sha256": "63fb5ca33dcadbe913768a5e18ac0670bd048c3cd17cd3cee46faf31f52bf6e5"
+        },
+        {
+          "batch": 864,
+          "stars": 2.765625,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-864.json",
+          "sha256": "606db5a4e8055e4cd352505368f32051799cba54363b726b94844aaf05611068"
+        },
+        {
+          "batch": 896,
+          "stars": 2.8125,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-896.json",
+          "sha256": "8377cf452050a578985fdc11dcce349ed0b934a5fa80dc54cb23c73587d569bf"
+        },
+        {
+          "batch": 928,
+          "stars": 2.84375,
+          "three": 85.9375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-928.json",
+          "sha256": "53ea69b6dff7079dce5400a58b1c9bb802dc4343d6f7e65f3f791a7f972129a6"
+        },
+        {
+          "batch": 960,
+          "stars": 2.8125,
+          "three": 84.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-960.json",
+          "sha256": "ba599292dbfa1ef709ba4c2497db3411a11d38c60f4cbb5cb9e3a7cd311f819a"
+        },
+        {
+          "batch": 992,
+          "stars": 2.765625,
+          "three": 82.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-992.json",
+          "sha256": "22c10149fdb7d0c205709953b70a558af83876c1fbe297751781909178d732f4"
+        },
+        {
+          "batch": 1024,
+          "stars": 2.84375,
+          "three": 87.5,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-control-only-v3-protocol-tick1-fp32-2048-fresh-20261125/evaluation-1024.json",
+          "sha256": "71942752ef48bbf4220ae601f47c32202319455b049fe5db6b1fb741efc0c0d0"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.8681640625
+        },
+        {
+          "batch": 64,
+          "stars": 1.216796875
+        },
+        {
+          "batch": 96,
+          "stars": 1.3798828125
+        },
+        {
+          "batch": 128,
+          "stars": 1.880859375
+        },
+        {
+          "batch": 160,
+          "stars": 2.05859375
+        },
+        {
+          "batch": 192,
+          "stars": 2.109375
+        },
+        {
+          "batch": 224,
+          "stars": 2.3251953125
+        },
+        {
+          "batch": 256,
+          "stars": 2.3388671875
+        },
+        {
+          "batch": 288,
+          "stars": 2.3251953125
+        },
+        {
+          "batch": 320,
+          "stars": 2.5419921875
+        },
+        {
+          "batch": 352,
+          "stars": 2.623046875
+        },
+        {
+          "batch": 384,
+          "stars": 2.6669921875
+        },
+        {
+          "batch": 416,
+          "stars": 2.685546875
+        },
+        {
+          "batch": 448,
+          "stars": 2.6630859375
+        },
+        {
+          "batch": 480,
+          "stars": 2.666015625
+        },
+        {
+          "batch": 512,
+          "stars": 2.751953125
+        },
+        {
+          "batch": 544,
+          "stars": 2.7314453125
+        },
+        {
+          "batch": 576,
+          "stars": 2.7236328125
+        },
+        {
+          "batch": 608,
+          "stars": 2.7041015625
+        },
+        {
+          "batch": 640,
+          "stars": 2.75390625
+        },
+        {
+          "batch": 672,
+          "stars": 2.765625
+        },
+        {
+          "batch": 704,
+          "stars": 2.763671875
+        },
+        {
+          "batch": 736,
+          "stars": 2.66015625
+        },
+        {
+          "batch": 768,
+          "stars": 2.65234375
+        },
+        {
+          "batch": 800,
+          "stars": 2.6943359375
+        },
+        {
+          "batch": 832,
+          "stars": 2.744140625
+        },
+        {
+          "batch": 864,
+          "stars": 2.75
+        },
+        {
+          "batch": 896,
+          "stars": 2.7333984375
+        },
+        {
+          "batch": 928,
+          "stars": 2.75390625
+        },
+        {
+          "batch": 960,
+          "stars": 2.7412109375
+        },
+        {
+          "batch": 992,
+          "stars": 2.7607421875
+        },
+        {
+          "batch": 1024,
+          "stars": 2.7421875
+        }
+      ],
+      "missing_training_versions": [],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.5625,
+          "three": 13.28125
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.6163194444444446,
+          "three": 71.35416666666667
+        },
+        "late": {
+          "complete": true,
+          "stars": 2.7760416666666665,
+          "three": 82.46527777777777
+        }
+      }
+    },
+    {
+      "label": "V2 编码＋V3 头",
+      "run": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125",
+      "color": "#797979",
+      "style": ":",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.53125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-0.json",
+          "sha256": "748104f203b1a9f6563e901bffe7f8ef2a23a84f8a6f19c9793edd6305ebf151"
+        },
+        {
+          "batch": 32,
+          "stars": 1.203125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-32.json",
+          "sha256": "3036848f0f8effb0ce6975d444ab56b80b1edd8f4c58b856a9c0f5029e85368e"
+        },
+        {
+          "batch": 64,
+          "stars": 1.265625,
+          "three": 3.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-64.json",
+          "sha256": "85e764856759c915c3f39f76d596f4d9c618e28fbca1c2b50d822cfc42516644"
+        },
+        {
+          "batch": 96,
+          "stars": 1.671875,
+          "three": 9.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-96.json",
+          "sha256": "c7f80bf25d04210bb1fd69fb90c332e290f5e8dba1f05e4006702c80519b31c6"
+        },
+        {
+          "batch": 128,
+          "stars": 2.03125,
+          "three": 31.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-128.json",
+          "sha256": "c111a924ecbfd6266911b804eb519705ec5081a742a94970e8a7d516df30dc2a"
+        },
+        {
+          "batch": 160,
+          "stars": 2.015625,
+          "three": 34.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-160.json",
+          "sha256": "7e12ee43f44fb3ab0c068d5c2694d4316429c2e3166f2936c2b1906c49df5256"
+        },
+        {
+          "batch": 192,
+          "stars": 2.125,
+          "three": 39.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-192.json",
+          "sha256": "a5e34e30c2e7feba00e0ea2d9e23f042f990345ed90d696f45dda77305d788c5"
+        },
+        {
+          "batch": 224,
+          "stars": 2.03125,
+          "three": 37.5,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-224.json",
+          "sha256": "fbdb0e100e0b162be99a9d4eb128901a18812c4bb9ef86fe6e76faf6c4cc1888"
+        },
+        {
+          "batch": 256,
+          "stars": 2.140625,
+          "three": 42.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-256.json",
+          "sha256": "52c0cdf465d983c59d96413533306a575161c4781e50420fae9f259a5433b80e"
+        },
+        {
+          "batch": 288,
+          "stars": 2.125,
+          "three": 42.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-288.json",
+          "sha256": "360fe9943d685a00b73eb8305188c89bd33c9623b838387a91b2a7300b350a68"
+        },
+        {
+          "batch": 320,
+          "stars": 2.265625,
+          "three": 43.75,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-320.json",
+          "sha256": "568200c70847090684f2d330f33552d0b44f25b5d466bd1ceaa79a3b3d56f613"
+        },
+        {
+          "batch": 352,
+          "stars": 2.265625,
+          "three": 46.875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-352.json",
+          "sha256": "337b718055097623398a450a7c5740d5ef8c7058298168c2592bb1bf703b91f5"
+        },
+        {
+          "batch": 384,
+          "stars": 2.5,
+          "three": 62.5,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-384.json",
+          "sha256": "0bfc55be83987eef8d43cf44465989333b3dda2183547f1df8ef8237c7ba54ae"
+        },
+        {
+          "batch": 416,
+          "stars": 2.328125,
+          "three": 53.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-416.json",
+          "sha256": "af3b704f11c773072240c4f4cb06156a2c356ecb7329f82a0b62193673e8c518"
+        },
+        {
+          "batch": 448,
+          "stars": 2.4375,
+          "three": 57.8125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-448.json",
+          "sha256": "cc5a306a9cf176de3beb55a0edb7a9c1560092fc96ba57287ae5acab1938e452"
+        },
+        {
+          "batch": 480,
+          "stars": 2.3125,
+          "three": 54.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-480.json",
+          "sha256": "e0c267f899eb8195afac0ba6e805f22ed1ece86fb7763f204c5f90c53739a5bc"
+        },
+        {
+          "batch": 512,
+          "stars": 2.328125,
+          "three": 51.5625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-512.json",
+          "sha256": "5825a21b9c8b08442c195a970997a57f86365a38918dcfdd617dc811137c5b0e"
+        },
+        {
+          "batch": 544,
+          "stars": 2.34375,
+          "three": 46.875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-544.json",
+          "sha256": "e4b86cf6869a593927cb335171d9c3d554203253b17e1d4d8642790ade3ec4eb"
+        },
+        {
+          "batch": 576,
+          "stars": 2.390625,
+          "three": 53.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-576.json",
+          "sha256": "fc6fb197a410d6be1ef541c46ff4e79b72394d60b0cc041b91501400dc125bcb"
+        },
+        {
+          "batch": 608,
+          "stars": 2.53125,
+          "three": 64.0625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-608.json",
+          "sha256": "bd3873003577d10c676a93307c24e2377eb000893705e98e402af43e18cc8c2d"
+        },
+        {
+          "batch": 640,
+          "stars": 2.421875,
+          "three": 56.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-640.json",
+          "sha256": "24806fa52965f472c5964e0d7cc3e40b6c30a9489b6719d76bdceaa4918098c8"
+        },
+        {
+          "batch": 672,
+          "stars": 2.328125,
+          "three": 48.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-672.json",
+          "sha256": "73c78170ab5aa09ede77a56c3478d46052b614f3924deebe6cdb711101fa5322"
+        },
+        {
+          "batch": 704,
+          "stars": 2.46875,
+          "three": 56.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-704.json",
+          "sha256": "cb89c7840d1bccb0050ccf1444ddf7c7d9c076b7e51900e5450c8690c31fd59c"
+        },
+        {
+          "batch": 736,
+          "stars": 2.375,
+          "three": 56.25,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-736.json",
+          "sha256": "70953c88b31f84690bf5216a915004795beb45f3e529a067e98c2aa9854ab0a7"
+        },
+        {
+          "batch": 768,
+          "stars": 2.484375,
+          "three": 65.625,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-768.json",
+          "sha256": "bd365ffe20be923e4ce558156b558e6ddadf46a79fc90ca81ecc384f5db61625"
+        },
+        {
+          "batch": 800,
+          "stars": 2.328125,
+          "three": 54.6875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-800.json",
+          "sha256": "3e0af1a544916c3f6a20fa80846f7de5e9de47a726186054b0f90c647be73aca"
+        },
+        {
+          "batch": 832,
+          "stars": 2.34375,
+          "three": 53.125,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-832.json",
+          "sha256": "9de1578939ae8b4d5fef34e99b7c102988785132297a5596b8477a68389b749e"
+        },
+        {
+          "batch": 864,
+          "stars": 2.53125,
+          "three": 67.1875,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-864.json",
+          "sha256": "9ee63eee23fe43f5b234d27378fe5a15c35bd06c0f71782b7b355299bd604da1"
+        },
+        {
+          "batch": 896,
+          "stars": 2.28125,
+          "three": 50.0,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-896.json",
+          "sha256": "c733f24584fae0aaeee71109fe0aa7078005c0fe98158ea634f94ee26a6f9edc"
+        },
+        {
+          "batch": 928,
+          "stars": 2.515625,
+          "three": 59.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-928.json",
+          "sha256": "02d3176b6a8a8cbad87125f5de9063e394bd6056ba783b6b32c1ed186ace150b"
+        },
+        {
+          "batch": 960,
+          "stars": 2.453125,
+          "three": 59.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-960.json",
+          "sha256": "2fbc33f149b9dbbec327e759244ff80a4eb21532d0c115c62b06e207a980892c"
+        },
+        {
+          "batch": 992,
+          "stars": 2.3125,
+          "three": 48.4375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-992.json",
+          "sha256": "96916bafae92b91c59594bfb4cc81362b96be2bf12ac13c2dea1a8c6723eadf2"
+        },
+        {
+          "batch": 1024,
+          "stars": 2.40625,
+          "three": 59.375,
+          "source": "${PROJECT_ROOT}/runs/v2-encoder-full-v3-protocol-tick1-fp32-4096-fresh-20261125/evaluation-1024.json",
+          "sha256": "286695d58729d78ba72c74cbc4c2cf5a5ac76db74375314f07d0689e7855023e"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.8671875
+        },
+        {
+          "batch": 64,
+          "stars": 1.205078125
+        },
+        {
+          "batch": 96,
+          "stars": 1.509765625
+        },
+        {
+          "batch": 128,
+          "stars": 1.9580078125
+        },
+        {
+          "batch": 160,
+          "stars": 2.013671875
+        },
+        {
+          "batch": 192,
+          "stars": 1.9443359375
+        },
+        {
+          "batch": 224,
+          "stars": 2.1376953125
+        },
+        {
+          "batch": 256,
+          "stars": 2.2607421875
+        },
+        {
+          "batch": 288,
+          "stars": 2.2841796875
+        },
+        {
+          "batch": 320,
+          "stars": 2.2978515625
+        },
+        {
+          "batch": 352,
+          "stars": 2.3115234375
+        },
+        {
+          "batch": 384,
+          "stars": 2.2861328125
+        },
+        {
+          "batch": 416,
+          "stars": 2.3525390625
+        },
+        {
+          "batch": 448,
+          "stars": 2.341796875
+        },
+        {
+          "batch": 480,
+          "stars": 2.400390625
+        },
+        {
+          "batch": 512,
+          "stars": 2.4658203125
+        },
+        {
+          "batch": 544,
+          "stars": 2.2470703125
+        },
+        {
+          "batch": 576,
+          "stars": 2.365234375
+        },
+        {
+          "batch": 608,
+          "stars": 2.341796875
+        },
+        {
+          "batch": 640,
+          "stars": 2.4326171875
+        },
+        {
+          "batch": 672,
+          "stars": 2.4697265625
+        },
+        {
+          "batch": 704,
+          "stars": 2.4306640625
+        },
+        {
+          "batch": 736,
+          "stars": 2.4033203125
+        },
+        {
+          "batch": 768,
+          "stars": 2.33984375
+        },
+        {
+          "batch": 800,
+          "stars": 2.4169921875
+        },
+        {
+          "batch": 832,
+          "stars": 2.4150390625
+        },
+        {
+          "batch": 864,
+          "stars": 2.330078125
+        },
+        {
+          "batch": 896,
+          "stars": 2.439453125
+        },
+        {
+          "batch": 928,
+          "stars": 2.4541015625
+        },
+        {
+          "batch": 960,
+          "stars": 2.4423828125
+        },
+        {
+          "batch": 992,
+          "stars": null
+        },
+        {
+          "batch": 1024,
+          "stars": 2.3427734375
+        }
+      ],
+      "missing_training_versions": [
+        981,
+        982
+      ],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.54296875,
+          "three": 11.328125
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.3003472222222223,
+          "three": 50.520833333333336
+        },
+        "late": {
+          "complete": true,
+          "stars": 2.40625,
+          "three": 57.46527777777778
+        }
+      }
+    },
+    {
+      "label": "V3 编码＋V3 头（跑至512批）",
+      "run": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124",
+      "color": "#b54a4a",
+      "style": "--",
+      "validation": [
+        {
+          "batch": 0,
+          "stars": 0.53125,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-0.json",
+          "sha256": "748104f203b1a9f6563e901bffe7f8ef2a23a84f8a6f19c9793edd6305ebf151"
+        },
+        {
+          "batch": 32,
+          "stars": 1.140625,
+          "three": 1.5625,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-32.json",
+          "sha256": "21c11b653da92bb692be650585e08a155b11eb363636359acd8327d1aea4145e"
+        },
+        {
+          "batch": 64,
+          "stars": 1.46875,
+          "three": 7.8125,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-64.json",
+          "sha256": "2dc96d18e7ca5551ac5f387a4031b43ff3bfc84fe524669fddd6ae47f9fa17b6"
+        },
+        {
+          "batch": 96,
+          "stars": 1.546875,
+          "three": 10.9375,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-96.json",
+          "sha256": "a7a1410612e8a760aa30c9e3779e325a4be77788b4655f14d1d6bd317d218d72"
+        },
+        {
+          "batch": 128,
+          "stars": 2.125,
+          "three": 32.8125,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-128.json",
+          "sha256": "b5efbde78dc72c285b873becf1c60eb16d129671dcafafc8222544a2b118873f"
+        },
+        {
+          "batch": 160,
+          "stars": 2.296875,
+          "three": 46.875,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-160.json",
+          "sha256": "280d1b344928749f26ac351ae2cac9c19ac18fc16c475f74313507dfba875315"
+        },
+        {
+          "batch": 192,
+          "stars": 2.59375,
+          "three": 67.1875,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-192.json",
+          "sha256": "45a1a1c0d130dc6765f17ff35f4561d9710536e9effbbc81149a0dffc0658253"
+        },
+        {
+          "batch": 224,
+          "stars": 2.609375,
+          "three": 68.75,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-224.json",
+          "sha256": "5083e0fcd7e72e3d5902e57967344b61ca5409c7cca1d67da1cc2febc8978636"
+        },
+        {
+          "batch": 256,
+          "stars": 2.65625,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-256.json",
+          "sha256": "19297d8242f3c485d8e2f98f09e4ed4e9feb0e6d26928173c141c575638a466b"
+        },
+        {
+          "batch": 288,
+          "stars": 2.671875,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-288.json",
+          "sha256": "4c16dc8d6e554b19fb2e7dce0ff8deae0597c02afa8e5b65e25ff888bb51fbc5"
+        },
+        {
+          "batch": 320,
+          "stars": 2.671875,
+          "three": 73.4375,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-320.json",
+          "sha256": "e4101374b58022179c81271dfc6cae4669688013532967dcf8ee0e3ac749f15a"
+        },
+        {
+          "batch": 352,
+          "stars": 2.59375,
+          "three": 68.75,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-352.json",
+          "sha256": "8211e1139013714d49704628268c8ea6dd4db29fa963e309e14a62c5e88635d3"
+        },
+        {
+          "batch": 384,
+          "stars": 2.671875,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-384.json",
+          "sha256": "1c7a5fff239b35771b7558ae06d6255d41e49f27bff2c0b8d26eb25740c603aa"
+        },
+        {
+          "batch": 416,
+          "stars": 2.625,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-416.json",
+          "sha256": "a8609f09ece646bb783aba97572efdb4ff6eb72aa1467fe702b84639ee4ae050"
+        },
+        {
+          "batch": 448,
+          "stars": 2.421875,
+          "three": 59.375,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-448.json",
+          "sha256": "fba7f5aaff0f404af5b072cc8840c5ca29d57ea19dc3866f4ed0160176bf8f76"
+        },
+        {
+          "batch": 480,
+          "stars": 2.609375,
+          "three": 67.1875,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-480.json",
+          "sha256": "9f243d92115dedb4c49c42a96c434187013fecf98bc9bade6c5059c5a5a9af51"
+        },
+        {
+          "batch": 512,
+          "stars": 2.71875,
+          "three": 75.0,
+          "source": "${PROJECT_ROOT}/runs/network-v3-parallel-object-basic-scene-identity-global3-all-status-tick1-fp32-2048-four-gpu-fresh-20261124/evaluation-512.json",
+          "sha256": "caa1d018bd9ea9665dfce7259f69f933bfc1a43efabededb807afd6231db9576"
+        }
+      ],
+      "training": [
+        {
+          "batch": 32,
+          "stars": 0.8779296875
+        },
+        {
+          "batch": 64,
+          "stars": 1.29296875
+        },
+        {
+          "batch": 96,
+          "stars": 1.431640625
+        },
+        {
+          "batch": 128,
+          "stars": 1.814453125
+        },
+        {
+          "batch": 160,
+          "stars": 2.224609375
+        },
+        {
+          "batch": 192,
+          "stars": 2.416015625
+        },
+        {
+          "batch": 224,
+          "stars": 2.53515625
+        },
+        {
+          "batch": 256,
+          "stars": 2.61328125
+        },
+        {
+          "batch": 288,
+          "stars": 2.5966796875
+        },
+        {
+          "batch": 320,
+          "stars": 2.6181640625
+        },
+        {
+          "batch": 352,
+          "stars": 2.6259765625
+        },
+        {
+          "batch": 384,
+          "stars": 2.7001953125
+        },
+        {
+          "batch": 416,
+          "stars": 2.615234375
+        },
+        {
+          "batch": 448,
+          "stars": 2.5380859375
+        },
+        {
+          "batch": 480,
+          "stars": 2.544921875
+        },
+        {
+          "batch": 512,
+          "stars": 2.693359375
+        }
+      ],
+      "missing_training_versions": [],
+      "windows": {
+        "early": {
+          "complete": true,
+          "stars": 1.5703125,
+          "three": 13.28125
+        },
+        "middle": {
+          "complete": true,
+          "stars": 2.626736111111111,
+          "three": 71.52777777777777
+        },
+        "late": {
+          "complete": false,
+          "stars": null,
+          "three": null
+        }
+      }
+    }
+  ],
+  "same_ordered_64_layouts": true,
+  "limitations": [
+    "Seed17 exploration histories differ across architectures; curves compare complete systems, not isolated causal effects.",
+    "Single training seed in this figure; second-seed replication is separately plotted.",
+    "V3 reference ends at512; no late performance claim for that run.",
+    "Validation uses stochastic actions with fixed per-layout RNG seeds, not greedy."
+  ]
+}

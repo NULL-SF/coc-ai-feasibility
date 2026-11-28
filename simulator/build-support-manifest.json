@@ -1,0 +1,10 @@
+{
+  "archive": "simulator-build-support.tar.gz",
+  "bytes": 53412353,
+  "sha256": "2b4d2ca1f0c19801177e4c802eaadd49539fec3c2081581a9d6dde14a44612f1",
+  "files": {
+    "r8-8.3.37.jar": "900dfbc649519969fc5a4c7520d6b7355338e565fa1249874e0190b8d61b1199",
+    "android-api-stubs.jar": "84072541cbb711eff89f7277100ff854929a446dba7ceb1b195c340e0b4fd3cb"
+  },
+  "purpose": "Portable host-source compilation; Android SDK/NDK are in android-development archive; original libg is not built from source"
+}

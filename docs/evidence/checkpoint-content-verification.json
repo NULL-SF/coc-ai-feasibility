@@ -1,0 +1,24 @@
+[
+  {
+    "file": "policy.pt",
+    "batch": 960,
+    "optimizer_steps": 3840,
+    "model_state_tensors": 187,
+    "architecture_manifest": true,
+    "optimizer_state": true,
+    "torch_rng": true,
+    "python_rng": true,
+    "cuda_rng": true
+  },
+  {
+    "file": "training-final.pt",
+    "batch": 1024,
+    "optimizer_steps": 4096,
+    "model_state_tensors": 187,
+    "architecture_manifest": true,
+    "optimizer_state": true,
+    "torch_rng": true,
+    "python_rng": true,
+    "cuda_rng": true
+  }
+]

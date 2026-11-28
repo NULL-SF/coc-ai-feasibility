@@ -1,0 +1,17 @@
+{
+  "stored_at": "2026-11-15T21:10:24.887414+08:00",
+  "source_url": "https://github.com/Enjoyop2/Clash-of-Clans-data-assets",
+  "tree_sha": "26587c9757d9535ce568b651de28e1196ff90b94",
+  "archive_sha256": "cfcf17d752a3a80a2b6cdd62a4a6ba8bfbda63e84035d81fb63d87bd5237f20e",
+  "archive_bytes": 113272848,
+  "repository_files": 7711,
+  "repository_bytes": 414744783,
+  "all_git_blobs_verified": true,
+  "level_version_references": 13968,
+  "level_version_references_resolvable": 13968,
+  "versions": 44,
+  "all_levels_resource_files": 1951,
+  "supplementary_files": 347,
+  "production_battle_changed": false,
+  "status": "raw sources stored; not certified as legal training layouts"
+}

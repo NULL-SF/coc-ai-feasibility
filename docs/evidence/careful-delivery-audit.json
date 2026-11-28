@@ -1,0 +1,29 @@
+{
+  "checked_at": 1795898484.231896,
+  "passed": true,
+  "git_source_export_restored": "/tmp/coc-delivery-final-audit-20261129",
+  "data_raw_files_verified": 8063,
+  "source_layout_hashes_verified": 638,
+  "scenario_count": 431,
+  "native_projection_equivalent": true,
+  "attachments_sha256_all_passed": [
+    "simulator-runtime.tar.gz",
+    "model-weights.tar.gz",
+    "android-development.tar.gz",
+    "android-development.tar.gz.part000",
+    "android-development.tar.gz.part001",
+    "android-development.tar.gz.part002",
+    "android-development.tar.gz.part003",
+    "android-development.tar.gz.part004",
+    "simulator-build-support.tar.gz",
+    "dataset-source-original.zip"
+  ],
+  "strict_checkpoint_load": true,
+  "cpu_end_to_end": true,
+  "formal_training_entry_resume": true,
+  "additional_cli_optimizer_steps": 0,
+  "monitor_idle_and_explicit_run": true,
+  "missing_resource_setup_returns_failure": true,
+  "current_changes": "Only resource-setup and monitor support scripts changed; frozen network/runtime and checkpoints unchanged.",
+  "historical_acceptance_reused": "GPU update, Android real browser interactions and editor source-build records remain applicable; those implementations unchanged."
+}

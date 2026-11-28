@@ -1,0 +1,9 @@
+{
+  "checked_at": 1795888838.7379637,
+  "passed": true,
+  "runtime": "GitHub exported fixed runtime with original CPU/Bionic assets",
+  "ticks_advanced": 4,
+  "seconds": 20.42531394958496,
+  "model_training_started": false,
+  "scope": "Native reset and four real engine ticks; no model learning or Android UI test."
+}

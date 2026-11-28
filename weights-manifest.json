@@ -1,0 +1,14 @@
+[
+  {
+    "name": "policy.pt",
+    "bytes": 29694579,
+    "sha256": "00564dd0ce460ad319deada1d14c3da8e6906eef3e2bcf3ff48ee50018ecd964",
+    "distribution": "Separate GitHub Release attachment; ignored by Git"
+  },
+  {
+    "name": "training-final.pt",
+    "bytes": 29696459,
+    "sha256": "b7c1f5cc7cbca199e48d000ad1e6b7933a0eae00e5a366a154e42107d752e34d",
+    "distribution": "Separate GitHub Release attachment; ignored by Git"
+  }
+]

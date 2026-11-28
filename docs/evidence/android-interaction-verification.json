@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "seconds": 3.5051206159987487,
+  "native_frame_size": [
+    1280,
+    720
+  ],
+  "browser_deploy_command": {
+    "command_type": 7885,
+    "kind": "troop",
+    "data": 4000013,
+    "x": 1.0078125,
+    "y": 23.966796875,
+    "result": 0,
+    "clock": 0
+  },
+  "paused": true,
+  "single_step_before": 12,
+  "single_step_after": 13,
+  "native_image_updated": true,
+  "javascript_exceptions": [],
+  "scope": "Restored Android/KVM: real original GLES frame, browser troop-card/world clicks, native successful deployment feedback, pause and single-step; not exhaustive gameplay coverage"
+}

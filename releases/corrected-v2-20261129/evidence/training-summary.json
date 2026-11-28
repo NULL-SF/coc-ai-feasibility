@@ -1,0 +1,15 @@
+{
+  "state": "budget_complete",
+  "completed_batches": 1024,
+  "batch_budget": 1024,
+  "completed_optimizer_steps": 4096,
+  "maximum_optimizer_steps": 4096,
+  "best_version": 960,
+  "best_selection_key": [
+    61,
+    189,
+    6350
+  ],
+  "reward": "2*stars+destruction/100",
+  "budget_unit": "optimizer_steps"
+}

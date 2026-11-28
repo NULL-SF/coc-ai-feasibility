@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="research.coc.offline">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="28"/>
+  <application android:label="Offline Engine Research" android:debuggable="true" android:allowBackup="false">
+    <activity android:name="research.coc.offline.OfflineBattleActivity" android:exported="true"/>
+  </application>
+</manifest>

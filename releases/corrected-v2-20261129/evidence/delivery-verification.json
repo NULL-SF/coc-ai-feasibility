@@ -1,0 +1,11 @@
+{
+  "checked_at": 1795885761.8874216,
+  "release": "corrected-v2-20261129",
+  "parameters": 2444067,
+  "strict_checkpoint_load": true,
+  "source_hashes_checked": 291,
+  "legal_sampled_actions": 52,
+  "cpu_sampling_replay_max_log_probability_error": 0.0,
+  "new_training_started": false,
+  "scope": "Actual packaged CPU runtime and checkpoint;52 saved battle/draft observations. Historical native/regression evidence included; no new learning experiment."
+}

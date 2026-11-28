@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "raw_files_verified": 8063,
+  "raw_bytes": 432669049,
+  "source_layout_hashes_verified": 638,
+  "catalog_sha256": "af6aef280a91c8bcbc4b4738c85cb1cb478fdcdc529455b701faa3c7c29cf515",
+  "summary": {
+    "raw": 638,
+    "eligible": 431,
+    "rejected": 207,
+    "townhalls": {
+      "1": 2,
+      "10": 38,
+      "4": 3,
+      "11": 27,
+      "12": 29,
+      "13": 56,
+      "14": 58,
+      "15": 64,
+      "16": 82,
+      "17": 31,
+      "18": 7,
+      "2": 1,
+      "3": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 28
+    },
+    "kinds": {
+      "preset": 21,
+      "test": 410
+    },
+    "splits": {
+      "train": 367,
+      "validation": 64
+    },
+    "by_townhall_split": {
+      "1": {
+        "train": 2
+      },
+      "10": {
+        "train": 32,
+        "validation": 6
+      },
+      "4": {
+        "train": 2,
+        "validation": 1
+      },
+      "11": {
+        "train": 23,
+        "validation": 4
+      },
+      "12": {
+        "train": 25,
+        "validation": 4
+      },
+      "13": {
+        "train": 48,
+        "validation": 8
+      },
+      "14": {
+        "train": 49,
+        "validation": 9
+      },
+      "15": {
+        "train": 54,
+        "validation": 10
+      },
+      "16": {
+        "train": 70,
+        "validation": 12
+      },
+      "17": {
+        "validation": 5,
+        "train": 26
+      },
+      "18": {
+        "validation": 1,
+        "train": 6
+      },
+      "2": {
+        "train": 1
+      },
+      "3": {
+        "train": 1
+      },
+      "5": {
+        "train": 1
+      },
+      "6": {
+        "train": 1
+      },
+      "7": {
+        "train": 1
+      },
+      "8": {
+        "train": 1
+      },
+      "9": {
+        "validation": 4,
+        "train": 24
+      }
+    }
+  },
+  "cross_split_families": [
+    {
+      "family": "30391ac77b34936a8c6acfdc3b8ddb66cbd47c54ef22e59b34a6a295c2af9838",
+      "members": [
+        {
+          "id": "f2ec2439ab79e090ffc5ced2",
+          "split": "train"
+        },
+        {
+          "id": "bf8663b67c6331417b9d6c91",
+          "split": "validation"
+        }
+      ]
+    }
+  ],
+  "independent_test_split": false,
+  "raw_rebuild": {
+    "all_scenarios_native_projection_equivalent": true,
+    "eligible_ids_match": true,
+    "placement_families_match": true,
+    "current_import_scenarios_different_from_historical": [
+      "92148e6c725b175f2a3c5453",
+      "3fac8e57371b36a3efc0dbc8",
+      "1c0c788870df104c2cc8e061",
+      "f893afd1fd8ecd8d13a85074",
+      "6cbfca163b6b9dbf00ff6e7e",
+      "6c221d1e3d178c215457a9cc"
+    ],
+    "raw_rebuilt_summary": {
+      "raw": 638,
+      "eligible": 431,
+      "rejected": 207,
+      "townhalls": {
+        "1": 2,
+        "10": 38,
+        "4": 3,
+        "11": 27,
+        "12": 29,
+        "13": 56,
+        "14": 58,
+        "15": 64,
+        "16": 82,
+        "17": 31,
+        "18": 7,
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 28
+      },
+      "kinds": {
+        "preset": 21,
+        "test": 410
+      },
+      "splits": {
+        "test": 64,
+        "train": 294,
+        "validation": 73
+      }
+    },
+    "note": "Raw rebuild is separately saved; frozen catalog remains authoritative for the delivered experiment."
+  },
+  "training_started": false
+}

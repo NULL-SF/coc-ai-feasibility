@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "formal_train_entry_resume_accepted": true,
+  "completed_batches": 1024,
+  "optimizer_steps": 4096,
+  "additional_optimizer_steps": 0,
+  "monitor_switched_to_explicit_run": true,
+  "state": "budget_complete"
+}

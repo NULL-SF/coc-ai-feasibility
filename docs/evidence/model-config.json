@@ -1,0 +1,20 @@
+{
+  "release": "corrected-v2-20261129",
+  "parameters": 2444067,
+  "architecture": "Corrected V2 typed recursive encoder,3 global fusion layers,2 decoder layers,original autoregressive heads",
+  "precision": "FP32; TF32 disabled",
+  "tick_unit": 1,
+  "wait": "quantity=N means N native ticks",
+  "validation": {
+    "selection": "Original training best.pt; validation rank: three-star count, total stars, total destruction. No new selection experiment.",
+    "checkpoint_batch": 960,
+    "optimizer_steps": 3840,
+    "cases": 64,
+    "three_star_count": 61,
+    "three_star_percent": 95.3125,
+    "mean_stars": 2.953125,
+    "mean_damage": 99.21875,
+    "late_768_1024_mean_three_star_percent": 85.9375,
+    "scope": "Same fixed64 validation layouts used during training. Not an independent test or guarantee of100%."
+  }
+}

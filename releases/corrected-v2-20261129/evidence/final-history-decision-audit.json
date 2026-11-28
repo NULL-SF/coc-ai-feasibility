@@ -1,0 +1,415 @@
+{
+  "checked_at": 1795567181.9412467,
+  "history": {
+    "human_project_sessions": 10,
+    "human_messages": 565,
+    "source": "final-history-human-message-inventory.json",
+    "frozen_tests": 88,
+    "workspace_tests": 88,
+    "frozen_snapshot_correction_hashes_verified": true,
+    "audit_generator_retains_all24_groups": true
+  },
+  "factual_corrections": [
+    {
+      "id": "transport_alternatives",
+      "final_rule": "有援军兵时，部署前可选择旗帜；携带器械不提前删除旗帜；自有和援赠器械均适用。",
+      "source_files": [
+        "coc_battle/spatial.py",
+        "native-engine-research/reinforcement_selection.py"
+      ],
+      "validation_files": [
+        "native-official/native-report.json",
+        "regression.log"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "transport_success_lock",
+      "final_rule": "首次成功部署旗帜或器械后互斥锁定；失败不锁定，卸载或死亡不解锁；同批重复或互斥组合在执行层拒绝。",
+      "source_files": [
+        "native-engine-research/reinforcement_selection.py",
+        "coc_battle/environment.py"
+      ],
+      "validation_files": [
+        "native-official/native-report.json",
+        "regression.log"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "transport_native_card",
+      "final_rule": "选择运输方式调用原版7130，原版卡片同步；不额外推进战斗tick。",
+      "source_files": [
+        "native-engine-research/original_deployment_actions.py",
+        "native-engine-research/resident_original_scene.py"
+      ],
+      "validation_files": [
+        "display/display-report.json",
+        "native-official/native-report.json"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "castle_spells",
+      "final_rule": "无援军兵不提供旗帜；援军法术独立，来源、库存、等级和容量分别校验。",
+      "source_files": [
+        "native-engine-research/reinforcement_selection.py",
+        "coc_battle/unified_battle.py",
+        "coc_battle/army_plan.py"
+      ],
+      "validation_files": [
+        "regression.log",
+        "native-official/native-report.json",
+        "native-recall/edges.json"
+      ],
+      "historical_restore_status": "incomplete",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "single_selected_siege",
+      "final_rule": "遵守已约定的选配子集：自有和援赠器械合计最多选一台，mask与独立配兵校验一致。",
+      "source_files": [
+        "coc_battle/army_plan.py",
+        "coc_battle/unified_draft.py"
+      ],
+      "validation_files": [
+        "regression.log"
+      ],
+      "historical_restore_status": "already retained",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "warden_alt_mode",
+      "final_rule": "仅目录HasAltMode的英雄开放模式；当前常驻英雄为永王。自身首次成功部署前可切，其他部队已下场或正式计时不影响；自身部署后及召回后禁切。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "native-engine-research/original_deployment_actions.py",
+        "native-engine-research/reinforcement_selection.py"
+      ],
+      "validation_files": [
+        "native-official/native-report.json",
+        "display/display-report.json",
+        "regression.log"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "warden_native_mode",
+      "final_rule": "使用原版7398命令JSON loader与getter，观测和原生配置一致；不是仅改avatar。",
+      "source_files": [
+        "native-engine-research/original_deployment_actions.py",
+        "coc_battle/native_policy_observer.py"
+      ],
+      "validation_files": [
+        "native-official/native-report.json",
+        "display/display-report.json"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "draft_constraints",
+      "final_rule": "英雄出战数、宠物唯一归属、装备兼容/互斥、本数解锁、超级兵类型上限和所有容量受约束；可提前开战，不强制填满或强制装备；战斗不更换阵容、宠物或装备。",
+      "source_files": [
+        "coc_battle/unified_draft.py",
+        "coc_battle/army_plan.py",
+        "native-engine-research/offense_options.py"
+      ],
+      "validation_files": [
+        "regression.log"
+      ],
+      "historical_restore_status": "already retained, reverified",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "recall_native_members",
+      "final_rule": "召回选择、容量、优先级和完成时机由原版执行；器械及未释放载兵不能召回，释放后的援军可召回；不是重写库存生成新兵。 传送门装备生成召回组和重部署同样走原版状态反馈。",
+      "source_files": [
+        "coc_battle/native_policy_observer.py",
+        "coc_battle/unified_battle.py"
+      ],
+      "validation_files": [
+        "native-recall/edges.json",
+        "native-recall/recall-multigroup.json",
+        "native-lifecycles/lifecycle-report.json"
+      ],
+      "historical_restore_status": "incomplete",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "recall_container_identity",
+      "final_rule": "army/donated召回容器由法术来源决定，不等同成员原兵源；多组及同索引不同容器独立，组索引仅作执行引用。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "native-engine-research/original_deployment_actions.py"
+      ],
+      "validation_files": [
+        "native-recall/edges.json",
+        "native-recall/recall-multigroup.json",
+        "display/recall-display-multigroup.json",
+        "regression.log"
+      ],
+      "historical_restore_status": "incomplete",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "recall_state",
+      "final_rule": "原对象重部署保留血量、技能使用/就绪、克隆寿命及效果；技能按原版就绪延迟开放；召回不恢复运输槽。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "coc_battle/runtime_observation.py",
+        "coc_battle/native_policy_observer.py"
+      ],
+      "validation_files": [
+        "native-recall/edges.json",
+        "native-recall/hero-unused-readiness.json",
+        "regression.log",
+        "native-lifecycles/lifecycle-report.json"
+      ],
+      "historical_restore_status": "incomplete",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "recall_no_double_count",
+      "final_rule": "召回组内成员从场上实体、网格、技能候选及运动估计排除；重部署恢复，清除旧位置防止虚假传送速度。",
+      "source_files": [
+        "coc_battle/spatial.py"
+      ],
+      "validation_files": [
+        "native-recall/recall-multigroup.json",
+        "regression.log"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "recall_hand_input",
+      "final_rule": "召回组及所有成员作为手牌和候选内容输入，含类型、等级、血量、技能等；不只输入临时ID；数量字段不适用。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "training/typed_entity_encoder.py"
+      ],
+      "validation_files": [
+        "regression.log"
+      ],
+      "historical_restore_status": "partially retained; runtime state completed",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "guardian_projection",
+      "final_rule": "18本当前阵型守护者数组正确转换原生字段；实际激活布局slot0与源配置一致，等级和坐标不改写；未知等级不编造满级。",
+      "source_files": [
+        "native-engine-research/extended_scenario.py",
+        "coc_battle/attack_configuration.py",
+        "coc_battle/entity_observation.py"
+      ],
+      "validation_files": [
+        "guardian-native-proof.json",
+        "additional-regression-fixed-path.log"
+      ],
+      "historical_restore_status": "already retained; reverified7 native layouts",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "building_modes",
+      "final_rule": "建筑改装、武器模式、武器等级和超充配置绑定到对应实体及坐标；保持防守源配置。",
+      "source_files": [
+        "coc_battle/entity_observation.py",
+        "coc_battle/attack_configuration.py"
+      ],
+      "validation_files": [
+        "additional-regression-fixed-path.log",
+        "regression.log"
+      ],
+      "historical_restore_status": "already retained; reverified",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "runtime_truth",
+      "final_rule": "HP区分已知/未知/不适用；法术、克隆、活动能力、减伤列表的运行时计时和状态来自已核验原版读取，保留单位；不以配置总时长伪造剩余寿命。",
+      "source_files": [
+        "coc_battle/native_policy_observer.py",
+        "coc_battle/runtime_observation.py",
+        "coc_battle/spatial.py"
+      ],
+      "validation_files": [
+        "regression.log"
+      ],
+      "historical_restore_status": "missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "visibility_and_targets",
+      "final_rule": "隐藏陷阱/特斯拉不提前泄漏；触发后生命周期保留，重装不被历史触发覆盖；攻击目标为可见浅层关系，防环且实例ID不作神经数值特征。",
+      "source_files": [
+        "coc_battle/spatial.py",
+        "coc_battle/runtime_observation.py"
+      ],
+      "validation_files": [
+        "regression.log",
+        "additional-regression-fixed-path.log"
+      ],
+      "historical_restore_status": "runtime refinements missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "clone_owner",
+      "final_rule": "镜像不被当成另一个装备/宠物本体，保留自己的动态效果；技能状态关联本体。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "coc_battle/entity_observation.py"
+      ],
+      "validation_files": [
+        "regression.log"
+      ],
+      "historical_restore_status": "runtime effect children missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "registered_input_contract",
+      "final_rule": "保留新增19个运行时属性和1个关系role，旧语义ID不重排；IPC/摘要/缓存包含动态变化，训练不复用旧计算图。",
+      "source_files": [
+        "coc_battle/entity_registry_v1.json",
+        "training/typed_entity_tensorizer.py",
+        "training/unified_transport.py",
+        "training/typed_entity_encoder.py"
+      ],
+      "validation_files": [
+        "regression.log",
+        "formal-initialization-proof.json"
+      ],
+      "historical_restore_status": "missing new registry and observer",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "execution_masks",
+      "final_rule": "每个普通action后推进1原版tick，wait数量即tick数，终局按实际推进结束；数量、库存、容量、命令预算及部队/法术位置mask在采样前约束，无事后数量截断改动作概率；执行失败不按成功计分。",
+      "source_files": [
+        "coc_battle/unified_actions.py",
+        "coc_battle/unified_battle.py",
+        "training/unified_policy.py"
+      ],
+      "validation_files": [
+        "regression.log",
+        "additional-regression-fixed-path.log",
+        "native-official/native-report.json"
+      ],
+      "historical_restore_status": "1tick retained; corrected dynamic execution restored",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "precision_replay_saving",
+      "final_rule": "FP32且TF32关闭；保留严格概率回放检查、无效公共softmax bias冻结、失败批次保存、原子checkpoint和来源/注册表归档。",
+      "source_files": [
+        "training/unified_policy.py",
+        "training/unified_learner.py",
+        "training/unified_run.py"
+      ],
+      "validation_files": [
+        "additional-regression-fixed-path.log",
+        "formal-initialization-proof.json"
+      ],
+      "historical_restore_status": "partially missing",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "physical32",
+      "final_rule": "逻辑回放窗口256，四张学习卡统一物理上限32，按原权重累积梯度；保留32场、4轮优化与原奖励。",
+      "source_files": [
+        "training/unified_learner.py",
+        "training/unified_run.py"
+      ],
+      "validation_files": [
+        "formal-initialization-proof.json",
+        "formal-training-proof.json"
+      ],
+      "historical_restore_status": "missing in historical exact restore; OOM occurred",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "presentation",
+      "final_rule": "原版动画时钟与结算推进修正保留；8766共享运输卡及两组召回2→1→0真实HUD验证。",
+      "source_files": [
+        "native-engine-research/resident_original_scene.py",
+        "native-engine-research/serve_original_battle.py"
+      ],
+      "validation_files": [
+        "additional-regression-fixed-path.log",
+        "display/display-report.json",
+        "display/recall-display-multigroup.json"
+      ],
+      "historical_restore_status": "current viewer already correct; not rolled back",
+      "retained_in_actual_training_runtime": true
+    },
+    {
+      "id": "hero_revive",
+      "final_rule": "复活法术按原版恢复原英雄；连续两次复活保留单个原对象，不生成额外英雄或重新开放普通英雄部署。",
+      "source_files": [
+        "coc_battle/unified_battle.py",
+        "coc_battle/native_policy_observer.py"
+      ],
+      "validation_files": [
+        "native-lifecycles/lifecycle-report.json"
+      ],
+      "historical_restore_status": "existing native lifecycle retained; freshly reverified",
+      "retained_in_actual_training_runtime": true
+    }
+  ],
+  "resolutions": [
+    {
+      "topic": "transport",
+      "final": "先保留旗帜/器械备选，首次成功部署互斥；不是携带器械就删除旗帜。"
+    },
+    {
+      "topic": "warden",
+      "final": "自身首次成功部署前可切模式，其他部队部署不锁；召回不重置。"
+    },
+    {
+      "topic": "tick",
+      "final": "普通动作1tick；wait数量N就是Ntick，替代此前8tick方案。"
+    },
+    {
+      "topic": "precision",
+      "final": "当前主训练FP32且TF32关闭，替代此前全BF16提议。"
+    },
+    {
+      "topic": "probability",
+      "final": "V3采用选择头等权、各合法数量/位置在各自条件内初始等权；完整候选等权的早期提议已被用户替代。原版V2主训练沿用原V2头，不能宣称是V3并行头。"
+    },
+    {
+      "topic": "network",
+      "final": "最新明确要求完整恢复V2。当前主训练原V2编码/三层融合/原V2头；V3实验单独记录，不能宣称旧编码已保留V3全部原始属性表达。"
+    },
+    {
+      "topic": "input_visibility",
+      "final": "保留已可靠读取的动态属性、效果、弹道和浅层攻击目标；不虚构预测命中、未读出的电链关系，不泄漏隐藏陷阱。"
+    },
+    {
+      "topic": "unchanged_training",
+      "final": "原奖励、32场、4组各8、4次更新、统一物理32、逻辑256保留；性能追平不以单测通过代替实测。"
+    }
+  ],
+  "repairs_this_recheck": [
+    "清单生成器补齐英雄复活第24项，保留后补规则和原生验证引用，已验证重生成不丢项。",
+    "增加可重复执行的工作区/运行快照复核脚本；测试使用原共享只读阵型fixtures。"
+  ],
+  "numerical_incident": "此前Native script destroyed根因仍未确认；已补故障捕获，不能说已彻底根治。",
+  "production_changes_this_recheck": false,
+  "training_restarted_this_recheck": false,
+  "evidence": [
+    "history-recheck-frozen.json",
+    "history-recheck-workspace.json",
+    "history-optimization-regression.log",
+    "correction-matrix.json",
+    "history-recheck-frozen-optimizations.json"
+  ],
+  "optimization_tests": {
+    "workspace": 27,
+    "actual_frozen_runtime": 27,
+    "passed": true
+  }
+}

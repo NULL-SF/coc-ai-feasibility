@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checked_at": 1795897506.7029653,
+  "source_restore": "Git staged source copied into independent test trees, isolated Python environment, resources extracted from delivery archives",
+  "core_cpu": true,
+  "minimal_restore_without_android_sdk_ndk": true,
+  "gpu_rollout_and_four_ppo_steps": true,
+  "checkpoint_save_and_exact_reload": true,
+  "five_browser_pages": true,
+  "android_kvm_boot": true,
+  "native_browser_deployment_pause_step": true,
+  "native_editor_and_layout_roundtrip": true,
+  "delivery_weights_unchanged": true,
+  "scope": "Delivery integration acceptance on Ubuntu22.04 x86_64/Python3.11. Bounded tests; no architecture search or long quality experiment."
+}

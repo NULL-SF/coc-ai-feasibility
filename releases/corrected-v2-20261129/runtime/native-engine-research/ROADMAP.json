@@ -1,0 +1,790 @@
+{
+  "objective": "Encapsulate the original international Clash of Clans main-village battle logic as a local, controllable simulation engine, with structured state and visual replay.",
+  "target": {
+    "apk_version": "18.647.5",
+    "bundled_resource_version": "18.647.3",
+    "primary_abi": "x86_64",
+    "fallback_abi": "arm64-v8a",
+    "apk_sha256": "6dccb0c0a494f9c5e0a2f543dfc2309f989dc215c3f23d758d87fa9c773f7f99"
+  },
+  "principles": [
+    "Keep the signed APK immutable; derived artifacts live separately.",
+    "Reuse original battle logic where possible; do not silently substitute approximate rules.",
+    "Old-version bindings are semantic references, never reusable addresses.",
+    "Record evidence, offsets, hashes, assumptions and failed checks.",
+    "Treat library execution as a separate milestone after initialization dependencies are understood.",
+    "No model training until deterministic simulation and replay are validated."
+  ],
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Sample baseline",
+      "status": "complete",
+      "exit": "Signed APK, exact resource version, hashes, ABI inventory and native dependencies recorded."
+    },
+    {
+      "id": "P1",
+      "name": "Static initialization and resource map",
+      "status": "complete",
+      "tasks": [
+        "Trace manifest entry point and Java library loading",
+        "Inventory JNI declarations and registrations",
+        "Inspect native initialization and Android dependencies",
+        "Identify resource container format and resource loading callers"
+      ],
+      "exit": "Evidence-backed initialization map and explicit unresolved dependencies; no guessed battle addresses.",
+      "progress_evidence": [
+        "international-18.647.5/manifest-entrypoints.json",
+        "international-18.647.5/dex-initialization.json",
+        "international-18.647.5/native-entry-evidence.json",
+        "international-18.647.5/initialization-findings.json",
+        "international-18.647.5/native-init-probe.json",
+        "international-18.647.5/recovered-function-map.json",
+        "international-18.647.5/command-dispatch-probe.json"
+      ],
+      "progress_note": "CSV decoding, six packed indexes and all 236 native cross-reference passes completed; narrow simulation dependencies identified."
+    },
+    {
+      "id": "P2",
+      "name": "Controlled runtime observation",
+      "status": "complete_for_minimal_harness",
+      "tasks": [
+        "Prepare an isolated matching Android runtime",
+        "Observe normal initialization and resource loading",
+        "Locate battle creation, tick dispatch and cleanup",
+        "Record a reference battle or document why unavailable"
+      ],
+      "exit": "Observed entry points with runtime traces and reproducible initialization procedure.",
+      "progress_note": "Observed original battle creation, command execution, tick dispatch and native termination in Unicorn. Android application startup and same-version live reference battle remain unavailable."
+    },
+    {
+      "id": "P3",
+      "name": "Minimal complete battle harness",
+      "status": "complete_with_process_reset",
+      "tasks": [
+        "Load a small defender layout and attacker army",
+        "Submit deployment commands",
+        "Advance battle to termination",
+        "Export state, result and events",
+        "Reset and repeat"
+      ],
+      "exit": "One complete local attack and 100 repeated identical-input runs with stable results; verify cleanup.",
+      "progress_note": "Complete original-code attack at step 795, destruction 100; 100/100 independent-process resets reproduce the same complete sampled state trace and command results. Native in-process teardown remains unverified.",
+      "validation_evidence": [
+        "international-18.647.5/minimal-battle.json",
+        "international-18.647.5/battle-repeatability.json",
+        "international-18.647.5/replay-browser-check.json"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Mechanics coverage and fidelity",
+      "status": "in_progress",
+      "tasks": [
+        "Cover walls, targeting, movement, projectiles and defensive attacks",
+        "Cover traps, spells, heroes, reinforcement and version-supported battle mechanics",
+        "Compare same-version reference traces",
+        "Track unsupported mechanics explicitly"
+      ],
+      "exit": "Published coverage matrix and measured trace differences; completeness claimed only for validated scope.",
+      "progress_note": "48 scenarios x 2 fresh processes passed exact per-subtick comparisons (38472 frame pairs), including original GameMode checksum. 47 troop HP/level checks, 136 building HP checks and 12 spell/healer/wall effect checks passed. No official reference trace; Poison damage/slow lacks targets. New TH11 comprehensive battle: 6332 original checksums and 466 complete state snapshots agree between original visual ART and fresh headless Android; 389 building HP and 3 defender hero HP checks match bundled CSV. This is not an official-client oracle. Final full-state audit: all 6332 complete TH11 state frames agree; 7 castle births and 3 explicitly requested hero abilities observed, all 7 trap types covered by main plus one supplemental fixture.",
+      "validation_evidence": [
+        "international-18.647.5/matrix/validation-summary.json",
+        "international-18.647.5/matrix/mechanics-validation.json",
+        "../android-runtime/th11-fidelity-audit.json"
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Training API and visualization",
+      "status": "partial",
+      "tasks": [
+        "Implement reset, step, observe and result API",
+        "Build replay viewer with pause, speed and entity inspection",
+        "Benchmark reset cost, battle throughput, memory and process parallelism"
+      ],
+      "exit": "Reproducible benchmark and visible full attack; training and rendering can run independently.",
+      "progress_note": "Original native visual battle service on 127.0.0.1:8766 supports reset/step/observe, deployments, pause and server-clock MJPEG playback. Legacy schematic UI and service have been retired to a checksum-verified archive; use port 8766. Training packaging, fast reset and general throughput benchmarks remain incomplete; visual performance is independently measured in android-runtime/visual-performance-browser.json. Extended original-camera full-map/pan/zoom and hero deployment/ability UI are connected; production large-battle validation is being recorded separately. Production browser completed all 6332 steps with exact full-state equality; original pan/zoom/full-map controls verified. Performance remains below 60 FPS and is recorded separately."
+    }
+  ],
+  "decision_gates": [
+    "If x86_64 requires Android services, use an Android runtime rather than assuming Linux ABI compatibility.",
+    "If resource decoding or native entry points cannot be verified statically, report the gap and move to controlled observation.",
+    "If current-version original logic cannot be driven reliably, present evidence before changing version or choosing a reimplementation."
+  ],
+  "current_limits": [
+    "48 representative scenarios, not full mechanics coverage or exhaustive combinations.",
+    "No same-version official reference trace: per-frame repetition does not prove official fidelity.",
+    "Full Android startup and some runtime dependencies remain outside the validated isolated simulation path.",
+    "Resets currently restore the resource checkpoint in a fresh process; native in-process teardown unverified.",
+    "TH11 representative battle now includes original attacking/defending heroes, equipment, traps and castle reinforcements; mechanisms outside the observed scope remain unverified.",
+    "Full official HUD update requires an unavailable Supercell ID owner: 8956c0 -> 139a010 accesses null +0x20. It remains excluded; battle logic and original world rendering are independent.",
+    "Original defaults are not necessarily a fully armed defender: explicit castle guard mode, ammunition and hero hall fields are required. Earlier incomplete-input runs are diagnostic only."
+  ],
+  "first_deliverable": "Completed minimal original-engine attack, structured trace, repeatability evidence and visual replay.",
+  "strict_fidelity_audit": {
+    "battle_original_code": "Observed original instruction execution with read-only entry counters and code-byte comparison.",
+    "renderer": "Original ART visual GameMode, camera, native view managers, Stage and GLES now render a complete baseline attack with moving/attacking troops and destruction. Browser GPU readback with click deployment, pause and step is served on loopback 8766. Baseline: all 881 state frames equal the historical headless component, 221 GPU captures; not an official full-client pixel comparison.",
+    "numeric_evidence": "Bundled APK CSV vs native object fields and selected effects; shares input provenance and is not an independent official reference.",
+    "runtime": "Additional real Android API30 x86_64/Bionic component host now loads unchanged original libraries and completes 119 CSV tables, six packed indexes and all 236 reference passes. Original POSIX asset backend selected explicitly; original NullContext. Complete signed application still fails at native startup with code 02.",
+    "official_fidelity": "Unverified; needs same-version input/configuration and official reference trace.",
+    "evidence": [
+      "international-18.647.5/execution-boundary-audit.json",
+      "international-18.647.5/render-resource-probe.json"
+    ]
+  },
+  "android_runtime": {
+    "kvm_enabled": true,
+    "official_apk_installed": true,
+    "official_application_startup": "fails: smxuhbhxh.ae: 02; cause unconfirmed",
+    "component_resource_initialization": "complete",
+    "original_renderer": "Original ART visual GameMode, camera, native view managers, Stage and GLES now render a complete baseline attack with moving/attacking troops and destruction. Browser GPU readback with click deployment, pause and step is served on loopback 8766. Baseline: all 881 state frames equal the historical headless component, 221 GPU captures; not an official full-client pixel comparison.",
+    "guest_outbound_network": "blocked IPv4 and IPv6; loopback allowed",
+    "rng_startup_dependency": "Original 0x113c710/0x113c760 use cached clock minus library start; seed increases by one when >=16 seconds. Early-start failure retained. Cross-runtime comparisons must match this condition without patching seed or clock.",
+    "evidence": [
+      "international-18.647.5/android-engine-initialization.json",
+      "international-18.647.5/android-checksum-diagnosis.json",
+      "international-18.647.5/android-matrix/early-start-failure.json",
+      "international-18.647.5/android-matrix/summary.json",
+      "international-18.647.5/android-matrix/evidence-validation.json",
+      "international-18.647.5/android-renderer-probe.json"
+    ],
+    "validated_component_cases": [
+      {
+        "id": "baseline",
+        "frames": 881,
+        "all_frames_equal": true
+      },
+      {
+        "id": "defense-level-3",
+        "frames": 1249,
+        "all_frames_equal": true
+      },
+      {
+        "id": "defense-level-5",
+        "frames": 1837,
+        "all_frames_equal": true
+      },
+      {
+        "id": "mixed-healer",
+        "frames": 989,
+        "all_frames_equal": true
+      },
+      {
+        "id": "position-bottom",
+        "frames": 801,
+        "all_frames_equal": true
+      },
+      {
+        "id": "position-corner",
+        "frames": 1373,
+        "all_frames_equal": true
+      },
+      {
+        "id": "position-fractional",
+        "frames": 869,
+        "all_frames_equal": true
+      },
+      {
+        "id": "position-right",
+        "frames": 749,
+        "all_frames_equal": true
+      },
+      {
+        "id": "position-top",
+        "frames": 869,
+        "all_frames_equal": true
+      },
+      {
+        "id": "reject-occupied",
+        "frames": 129,
+        "all_frames_equal": true
+      },
+      {
+        "id": "reject-out-of-bounds",
+        "frames": 129,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000000-level-1",
+        "frames": 821,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000000-level-3",
+        "frames": 809,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000001-level-1",
+        "frames": 877,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000001-level-3",
+        "frames": 877,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000002-level-1",
+        "frames": 537,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000002-level-3",
+        "frames": 517,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000005-level-1",
+        "frames": 881,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000005-level-3",
+        "frames": 881,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000009-level-1",
+        "frames": 881,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000009-level-3",
+        "frames": 881,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000011-level-1",
+        "frames": 753,
+        "all_frames_equal": true
+      },
+      {
+        "id": "spell-26000011-level-3",
+        "frames": 733,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000000-level-3",
+        "frames": 725,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000000-level-5",
+        "frames": 649,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000001-level-1",
+        "frames": 834,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000001-level-3",
+        "frames": 650,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000001-level-5",
+        "frames": 551,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000002-level-1",
+        "frames": 561,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000002-level-3",
+        "frames": 457,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000002-level-5",
+        "frames": 421,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000003-level-1",
+        "frames": 1749,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000003-level-3",
+        "frames": 1265,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000003-level-5",
+        "frames": 1029,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000004-level-1",
+        "frames": 245,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000004-level-3",
+        "frames": 245,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000004-level-5",
+        "frames": 245,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000005-level-1",
+        "frames": 1285,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000005-level-3",
+        "frames": 1097,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000005-level-5",
+        "frames": 941,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000006-level-1",
+        "frames": 736,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000006-level-3",
+        "frames": 654,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000006-level-5",
+        "frames": 577,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000008-level-1",
+        "frames": 741,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000008-level-3",
+        "frames": 677,
+        "all_frames_equal": true
+      },
+      {
+        "id": "troop-4000008-level-5",
+        "frames": 609,
+        "all_frames_equal": true
+      },
+      {
+        "id": "wall-control",
+        "frames": 1225,
+        "all_frames_equal": true
+      },
+      {
+        "id": "wall-jump",
+        "frames": 981,
+        "all_frames_equal": true
+      }
+    ],
+    "total_compared_component_frames": 38472,
+    "cross_runtime_full_48_case_matrix": true
+  },
+  "next_milestones": [
+    {
+      "id": "render-single-asset",
+      "exit": "Original visual asset loader, animation and original draw submission render one troop and one building into the validated EGL surface; export actual pixels to browser.",
+      "known_entries": {
+        "context_factory": "0x11ca5b0",
+        "gles_context_constructor": "0x131c320",
+        "runtime_movieclip_deserializer": "0x12acbb0",
+        "runtime_swf_deserializer": "0x12add00"
+      },
+      "status": "complete_for_representative_assets"
+    },
+    {
+      "id": "render-battle",
+      "exit": "Original camera and scene present the same battle state used by the logic path, with step/pause and actual original pixel frames.",
+      "status": "complete_for_fixed_low_level_component_scope; full-client pixel equivalence unverified",
+      "evidence": [
+        "international-18.647.5/native-visual-baseline-verification.json",
+        "international-18.647.5/original-browser-verification.json"
+      ]
+    },
+    {
+      "id": "simulation-reset-and-coverage",
+      "exit": "Verify original teardown and same-process reset, bounded memory and throughput; add targeted traps and defending-unit interactions before training.",
+      "status": "pending"
+    }
+  ],
+  "user_acceptance_requirements": {
+    "objective": "Offline battle simulation driven by original battle logic and original scene renderer, not a sprite gallery or schematic replay",
+    "required": [
+      "Configurable defender layout, troops, levels, deployment coordinates and spells",
+      "Original scene objects follow the same native battle state",
+      "Original animations, buildings, projectiles and spell effects rendered to viewable pixel frames",
+      "Complete battle lifecycle with pause, step and replay",
+      "Record original-code provenance, platform adaptations and fidelity gaps",
+      "Do not call complete or official-equivalent before evidence satisfies these requirements"
+    ],
+    "status": "Representative TH11 original-component battle complete; full official equivalence and full HUD remain unverified."
+  },
+  "render_scene_investigation": {
+    "logic_manager_listener_constructor": "0x820fd0",
+    "visual_object_factory": "0x821320",
+    "character_view_constructor": "0x812560",
+    "building_view_constructor": "0x806840",
+    "base_game_object_constructor": "0x81dbd0",
+    "visual_gamemode_constructor": "0xbf0390",
+    "art_host": "real ART process with original APK class path",
+    "platform_adapter": "Explicit component-only ApplicationUtilBase OS queries; original protected auxiliary class startup returns JNI_ERR; no full-client validation",
+    "stage_traversal": "0x10f7040",
+    "camera_scene_transform": "0xbf9be0",
+    "visual_updates": [
+      "0x8212a0",
+      "0x837ef0",
+      "0x8211e0"
+    ],
+    "screen_to_world": "original 0x8f42e0 plus live original scene transforms",
+    "inline_initialization": "0x6407ea..0x64083e registry and 0x640590..0x64062b application layer wiring",
+    "external_sdk_adaptations": [
+      "Zendesk failure callback",
+      "Helpshift unavailable; no network calls"
+    ],
+    "particle_update": "0x7e3bd0",
+    "camera_time_update": "0x8f0cd0",
+    "fixed_tick_float_inputs": [
+      0.016,
+      0.016
+    ],
+    "font_initializers": [
+      "0x10ed090",
+      "0x1094a00",
+      "0x10998e0"
+    ],
+    "remaining_ui_gap": "full HUD 0x8956c0 not enabled: isolated probe faults at 0x20",
+    "runtime_effect_asset_constructor": "0x7e7b20, size 0x28, mode 0; source 0x641f35..0x641f44",
+    "camera_position_zoom_setter": "0x1091ec0",
+    "placement_hint_lifecycle": "Original 0x852c00 hides placement hint after first successful browser troop/hero command; logic trajectory regression remains exact.",
+    "bulk_state_observer": "Read-only CModule, identical field schema, 6332 complete state frames equal original slow headless reader; no tick/state frame omission."
+  },
+  "visual_component_validation": {
+    "official_client_reference": false,
+    "scope": "corrected original visual component versus original headless traces; no official pixel oracle",
+    "visual_driver": {
+      "simulation_delta_seconds": 0.016,
+      "real_delta_seconds": 0.016,
+      "particle_update": "0x7e3bd0",
+      "camera_update": "0x8f0cd0",
+      "original_fonts_initialized": true
+    },
+    "passing_cases": 48,
+    "expected_cases": 48,
+    "all_cases_passed": true,
+    "frames_compared": 38472,
+    "completed_attacks": 46,
+    "rejection_cases": [
+      "reject-occupied",
+      "reject-out-of-bounds"
+    ],
+    "unique_component_processes": 48,
+    "saved_frame_archives_independently_rechecked": true,
+    "evidence": [
+      "international-18.647.5/visual-matrix/summary.json",
+      "international-18.647.5/native-visual-baseline-verification.json",
+      "international-18.647.5/original-browser-verification.json",
+      "international-18.647.5/original-render-timing-correction.json"
+    ]
+  },
+  "hardware_gpu": {
+    "active": true,
+    "display": ":9",
+    "gpu": "RTX 4090, second GPU, PCI 43:00.0",
+    "guest": "CocReference / emulator-5580 / original userdata retained",
+    "gles_evidence": "../android-runtime/hardware-gpu-surfaceflinger.txt",
+    "full_official_client_equivalence": false
+  },
+  "active_priorities": [
+    {
+      "order": 1,
+      "task": "Reverse original home/avatar loaders for complete defender setup",
+      "scope": [
+        "building types and modes",
+        "traps and trigger state",
+        "defending heroes and reinforcements"
+      ],
+      "exit": "Original loader/getters confirm each configured object, level and team; omissions rejected explicitly."
+    },
+    {
+      "order": 2,
+      "task": "Reverse complete attacker setup and command dispatch",
+      "scope": [
+        "troops and spells with native level bounds",
+        "heroes and abilities",
+        "equipment, pets and siege supported by fixed version"
+      ],
+      "exit": "Original command returns and observed effects demonstrate each supported feature; unresolved requirements stay explicit."
+    },
+    {
+      "order": 3,
+      "task": "Build one comprehensive main-village acceptance scenario",
+      "scope": [
+        "staged deployments",
+        "defending interactions",
+        "trigger and effect evidence"
+      ],
+      "exit": "Every claimed mechanism has an observed trigger/effect; only uncovered interactions require small supplemental scenarios."
+    },
+    {
+      "order": 4,
+      "task": "Connect original camera pan, zoom and full-map overview",
+      "exit": "Whole battlefield can be inspected; drag does not deploy; screen-to-world deployment remains correct after camera changes."
+    },
+    {
+      "order": 5,
+      "task": "Profile rendering transport and finalize training lifecycle",
+      "exit": "Measured browser frame/input latency; logic independent of rendering; reset, memory and throughput benchmarks."
+    }
+  ],
+  "coverage_policy": "One comprehensive primary scenario plus targeted supplemental cases for untriggered mechanics; repetition and cross-component agreement are not independent official equivalence.",
+  "th11_milestone": {
+    "status": "complete_for_representative_original_component_scope; official equivalence unverified",
+    "scenario": "international-18.647.5/th11-comprehensive.json",
+    "buildings_including_walls": 389,
+    "walls": 300,
+    "traps": 31,
+    "attacker_housing": 260,
+    "spell_capacity": 11,
+    "attacking_heroes": [
+      50,
+      50,
+      20
+    ],
+    "defending_heroes": [
+      50,
+      50,
+      20
+    ],
+    "defending_reinforcement_housing": 35,
+    "accepted_commands": 57,
+    "final_step": 6331,
+    "final_destruction": 62,
+    "matching_native_checksums": 6332,
+    "matching_full_snapshots": 6332,
+    "building_hp_checks": 389,
+    "official_client_reference": false,
+    "evidence": "../android-runtime/th11-fidelity-audit.json",
+    "all_complete_frames_equal": true,
+    "production_browser_complete": true,
+    "all_seven_trap_types_observed": true,
+    "mechanism_coverage_evidence": "../android-runtime/th11-mechanism-coverage.json",
+    "production_full_state_evidence": "../android-runtime/th11-production-full-state-verification.json"
+  },
+  "extended_input_bindings": {
+    "avatar_json_loader": "0xd6e410",
+    "hero_deploy": {
+      "type": 7641,
+      "loader": "0xe13080"
+    },
+    "hero_ability": {
+      "type": 7060,
+      "constructor": "0xe2b320",
+      "loader": "0xe2b710",
+      "factory_caveat": "Generic e02c60 returns null for this type; invoke the original whole constructor."
+    },
+    "castle_guard_mode": {
+      "json": "mode=0",
+      "load": "0xf42504",
+      "sleep_gate": "0xf428c5"
+    },
+    "defense_ammunition": {
+      "json": "ammo=original CSV AmmoCount",
+      "load": "0xf55ca0",
+      "empty_gate": "0xf4cc0d"
+    },
+    "hero_hall_required_json": [
+      "numHeroes",
+      "heroN.hero_global_id",
+      "heroLevelN.hero_level",
+      "m_numHeroSlots",
+      "numAttackingHeroes",
+      "attacking_heroN.attacking_hero_global_id"
+    ],
+    "hero_equipment_json": [
+      "character_items_claimed",
+      "character_item_upgrades",
+      "character_item_equipped_characters",
+      "character_item_equipped_slots"
+    ],
+    "level_conventions": "Unit/hero/spell UI levels are 1 based; native upgrade/layout levels are 0 based; building CSV TownHallLevel is 1 based."
+  },
+  "lossless_performance_milestone": {
+    "passed": true,
+    "display_fps": 45.74281713343216,
+    "median_frame_ms": 17.100000023841858,
+    "p95_frame_ms": 35.09999990463257,
+    "max_frame_ms": 434.1999999284744,
+    "full_frames_equal_slow_reference": 6332,
+    "ai_frames_equal_slow_reference": 6332,
+    "ai_stall_seconds_tested": 3,
+    "ai_pull_median_ms": 5.364576994907111,
+    "ai_pull_p95_ms": 7.5153380166739225,
+    "old_episode_cursor_rejected": true,
+    "evidence": "../android-runtime/th11-lossless-optimization-verification.json",
+    "scope": "local Chromium complete TH11 battle with concurrent lossless AI binary reader; no mechanism audit hooks; SSH not measured",
+    "all_ticks_retained": true,
+    "official_client_reference": false,
+    "interaction_evidence": "../android-runtime/th11-optimized-interaction.json",
+    "deployment_click_to_native_result_and_image_ms": 139.1824,
+    "camera_median_ms": 26.464,
+    "interaction_window_fps": 54.4993
+  },
+  "remote_visualization_milestone": {
+    "passed": true,
+    "network": {
+      "download_mbps": 5,
+      "upload_mbps": 2,
+      "latency_ms": 80
+    },
+    "transport": "vp8 WebCodecs",
+    "display_fps": 35.59270798963091,
+    "p95_frame_ms": 66.5,
+    "max_frame_ms": 500.1999999284744,
+    "received_mbps": 2.0923245802070767,
+    "local_wheel_preview_ms": 23.200000047683716,
+    "all_complete_frames_equal": 6332,
+    "ai_complete_frames_equal": 6332,
+    "official_client_reference": false,
+    "evidence": "../android-runtime/remote-frontend-verification.json",
+    "actual_user_ssh_tested": false,
+    "display_fps_definition": "canvas content changes; identical presentations not counted",
+    "interaction": {
+      "presentation_fps": 49.984709319004914,
+      "presentation_p95_frame_ms": 34.5,
+      "presentation_max_frame_ms": 149.89999997615814,
+      "manual_coordinate_deployment_to_native_success_and_display_ms": 184.53290197066963,
+      "all_complete_prefix_frames_equal": 1191,
+      "scope": "First ~19 seconds of TH11 gameplay with manual deployment and live camera gestures; Chromium throttling model, not actual user SSH; presentation calls include identical frames.",
+      "evidence": "../android-runtime/remote-interaction-verification.json"
+    }
+  },
+  "feature_coverage_milestone": {
+    "all_verified": false,
+    "troop_types_command_smoked": 49,
+    "spell_types_command_smoked": 18,
+    "hero_types_command_smoked": 6,
+    "accepted_deployments": 74,
+    "birth_hp_checks": 56,
+    "scope": "selected maximum CSV levels, command and entity/birth smoke only; not all effects, levels or legal official compositions",
+    "evidence": "../android-runtime/feature-coverage-audit.json"
+  },
+  "resident_reset_milestone": {
+    "passed": true,
+    "same_process": true,
+    "native_game_destructor": "0xbf0940",
+    "native_game_constructor": "0xbf0390",
+    "complete_frames_equal": 14426,
+    "binary_frames_equal": 14426,
+    "clock_or_rng_patched": false,
+    "live_th11_create_seconds": [
+      2.635,
+      2.052,
+      2.05
+    ],
+    "long_run_memory_bound_verified": false,
+    "all_scenarios_verified": false,
+    "evidence": [
+      "../android-runtime/resident-lifecycle-verification.json",
+      "../android-runtime/resident-live-create-verification.json"
+    ]
+  },
+  "original_hud_input_investigation": {
+    "complete": false,
+    "sdk_owner_constructor": "0xc5a6f0",
+    "sdk_delegate_setup": "0x1398720",
+    "original_jni_registration": "0x136de70",
+    "touch_input_methods": [
+      "0xbf4550",
+      "0xbf4630",
+      "0xbf4730"
+    ],
+    "remaining": "Full account SDK/root overlay remains blocked in standalone host; original CombatHUD factory/update and original Input/Stage/GameMode work without invoking account SDK root",
+    "evidence": "../android-runtime/native-hud-owner-probe.json",
+    "combat_subtree_restored": true
+  },
+  "original_deployment_ui_milestone": {
+    "requested": true,
+    "complete": true,
+    "priority": "Restore original visual/input paths alongside backend AI actions",
+    "ordered_work": [
+      "Recover original deployment flags and avatar army/CC/siege inventories; verify original acceptance and state changes",
+      "Verify hero ability lifecycle and equipment effects rather than deployment alone",
+      "Restore original HUD initialization without bypassing SDK branches; recover touch event layout and selection callbacks",
+      "Connect original selections to deployment, CC troops, siege selection and unload; retain backend AI entry",
+      "Validate representative combined battle with every tick captured; test rendering on/off independently"
+    ],
+    "acceptance": [
+      "Original selection state/counts/disabled states and skill readiness reflected",
+      "CC deploy and siege deploy/unload actually executed and consumed through original commands",
+      "No custom gameplay rule replacement; unresolved behavior explicitly marked",
+      "Original HUD must actually run before claiming official deployment UI"
+    ],
+    "evidence": [
+      "../android-runtime/original-controls-verification.json",
+      "../android-runtime/original-controls-replay-verification.json",
+      "../android-runtime/extended-original-hud-verification.json",
+      "../android-runtime/original-special-deployment-battle.json",
+      "../android-runtime/original-controls-full-reference.json",
+      "../android-runtime/original-controls-browser.json",
+      "../android-runtime/original-siege-switch-verification.json"
+    ],
+    "official_client_reference": false,
+    "isolated_probe": {
+      "evidence": "../android-runtime/original-special-deploy-probe.json",
+      "command_a_s_decoding": true,
+      "avatar_selector_populated_from_alliance_units": true,
+      "interpretation": "Recovered original Avatar preparation 0xd58a20; correct original capacity and alliance_units fields populate runtime inventory; earlier isolated probe is historical negative evidence"
+    },
+    "scope": "Original CombatHUD, native pointer dispatch, representative six hero skills, CC/siege deploy/unload and native switch menu; not all mechanics/equipment/levels or complete account HUD",
+    "remaining": [
+      "All equipment, pets, levels and siege unique effects",
+      "Independent signed official-client reference",
+      "Per-tick skill readiness/equipment/pet observation schema",
+      "Long-run training throughput and memory bounds"
+    ],
+    "combined_battle": {
+      "passed": true,
+      "steps": 7827,
+      "frames": 7828,
+      "destruction": 78,
+      "accepted_commands": 59,
+      "all_ticks_retained": true,
+      "evidence": "../android-runtime/original-controls-combined-th11.json",
+      "official_client_reference": false
+    }
+  },
+  "native_manual_input_fix": {
+    "passed": true,
+    "network_latency_ms": 80,
+    "rapid_clicks": 8,
+    "before_requests": 16,
+    "after_requests": 1,
+    "before_confirmed_ms": 1581.6,
+    "after_confirmed_ms": 366.1,
+    "menu_reclamation": true,
+    "camera_auto_zoom_drift_fixed": true,
+    "all_observed_ticks_retained": true,
+    "host_inline_ui_bookkeeping_recovered": true,
+    "official_client_reference": false,
+    "evidence": [
+      "../android-runtime/native-input-burst-before.json",
+      "../android-runtime/native-input-burst-after.json",
+      "../android-runtime/native-input-packet-verification.json",
+      "../android-runtime/original-controls-full-reference.json"
+    ]
+  }
+}

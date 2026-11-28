@@ -1,0 +1,40 @@
+change,description,historical_assessment,local_evidence_reference,final_disposition
+完整修正规则V2,原编码、3层全局融合、原条件输出头,主基线；完整1024批已完成,[v2-factual-corrections-20261125](../../runs/v2-factual-corrections-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2编码＋当前V3协议,仅恢复编码和全局融合，保留当前候选解码、输出头及概率,运行中；早期完整曲线仍落后主基线,[v2-full-v3-protocol-control-20261125](../../runs/v2-full-v3-protocol-control-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+分支内部Transformer,各类编码后先内部交互再全局融合,已移除；未见保留理由，不能从非单变量历史归因,[v3-global3-no-branch-interaction-20261124](../../runs/v3-global3-no-branch-interaction-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+空间分支,50×50、50→10汇聚、直接10×10；普通/可学习加权汇聚,都曾探索；当前无空间分支，独立收益尚未证明,[v3-spatial10-audit-20261123](../../runs/v3-spatial10-audit-20261123),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+共享递归属性编码,字段键/值/类型/状态共享，手牌/实体/全局复用,工程统一；V2本来也有共享及递归，不能称V3独有,[v3-shared-frontend-20261124](../../runs/v3-shared-frontend-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+紧凑语义树,减少包装层，保留属性、关系、顺序、状态,原型验证；未单独证明训练收益,[v3-semantic-compact-20261124](../../runs/v3-semantic-compact-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2核心＋完整细节混合,额外细节残差和融合,64批未改善，未采用,[v3-learning-goal-20261124](../../runs/v3-learning-goal-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+统一ObjectCore V6,基础属性直达＋完整递归细节,64批未追平，转V7,[v3-object-core-20261124](../../runs/v3-object-core-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+候选身份残差 V7,候选实体身份绕过候选深层解码后加回,完整512批；优于多项后续试验，整体仍低于修正V2,[v3-candidate-identity-20261124](../../runs/v3-candidate-identity-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+属性记录MLP V8,键值和元数据绑定后共享MLP,64批无优于V7的收益，未采用,[v3-attribute-record-20261124](../../runs/v3-attribute-record-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2场景融合 V9,在V8上靠拢V2全局融合,128批仍未追平；非纯融合与V7对照,[v3-v2-scene-fusion-20261124](../../runs/v3-v2-scene-fusion-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+自适应候选融合 V10,按上下文学习身份残差强度,128批无确认收益，未采用,[v3-adaptive-candidate-fusion-20261124](../../runs/v3-adaptive-candidate-fusion-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+所属实体条件细节 V11,按owner调整细节通道,128批未改善，未采用,[v3-owner-detail-fusion-20261124](../../runs/v3-owner-detail-fusion-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+关系分组汇聚 V12,分组保留对象关系,128批无确认收益，未采用,[v3-relation-object-pooling-20261124](../../runs/v3-relation-object-pooling-20261124),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+状态分离汇聚 V13,已知值和其他状态分开聚合,128批低于V7，未采用,[v3-status-separated-pooling-20261125](../../runs/v3-status-separated-pooling-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+基础与细节联合融合 V14,增加共享联合残差,128批低于V7，未采用,[v3-joint-object-fusion-20261125](../../runs/v3-joint-object-fusion-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+owner条件字段汇聚 V15,owner影响字段权重,128批摧毁率改善、三星及星数下降，未采用,[v3-owner-field-pooling-20261125](../../runs/v3-owner-field-pooling-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+核心前端关系汇聚 V16,在V7前端单独加关系分组,仅准备和测试；未正式训练,[v3-core-relation-pooling-20261125](../../runs/v3-core-relation-pooling-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2补全控制JSON,控制信息新增完整细节残差,原型已验证；不等于正式训练有效,[v2-control-details-20261125](../../runs/v2-control-details-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2补全原始属性,原始数值、未知/缺失状态残差；修正null路径,已训练变体未恢复V2效率,[v2-raw-numeric-null-fix-20261125](../../runs/v2-raw-numeric-null-fix-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2补细节＋身份残差,V2细节前端再加候选身份,128批仍落后，未采用,[v2-raw-candidate-residual-prototype-20261125](../../runs/v2-raw-candidate-residual-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2补细节＋独立候选查询,候选各自读场景，不互相注意,128批无确认收益，未采用,[v2-candidate-interaction-prototype-20261125](../../runs/v2-candidate-interaction-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2候选签名残差,候选行投影后加签名,128批无确认收益，未采用,[v2-signature-residual-prototype-20261125](../../runs/v2-signature-residual-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V2候选前缀树,共享候选祖先编码,128批无确认收益，未采用,[v2-prefix-tree-prototype-20261125](../../runs/v2-prefix-tree-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V7候选前缀树,完整ObjectCore＋祖先前缀融合,完整512批；448单点较好，完整早晚曲线均更差，未采用,[v3-object-prefix-fusion-20261125](../../runs/v3-object-prefix-fusion-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+融合归一化增益4,仅放大候选融合LayerNorm初值,256批低于V7与基线，未采用,[v3-fusion-norm-gain-20261125](../../runs/v3-fusion-norm-gain-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+完整候选字段直达残差,解码后加回完整字段聚合,完整32/64/96/128曲线均值低于V7与修正V2；已保存128批权重后计划停止,[v3-direct-token-residual-prototype-20261125](../../runs/v3-direct-token-residual-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+共享父节点＋叶子读场景,减少重复父查询，叶子再读场景,完整32/64/96/128曲线均值低于V7与修正V2；已保存128批权重后计划停止,[v3-shared-parent-layout-probe-20261125](../../runs/v3-shared-parent-layout-probe-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+V7独立候选查询,完整V7前端，去候选间注意,已完成128批评估并计划停止；整体未改善,[v3-object-independent-query-prototype-20261125](../../runs/v3-object-independent-query-prototype-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+细节初始增益0.01,完整信息不删，原0.1改0.01可学习初值,仅离线与4局Native预检；按最新V2逐项加回方向暂缓，不正式启动,[v3-detail-initial-scale-probe-20261125](../../runs/v3-detail-initial-scale-probe-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+历史初始化对照,恢复历史初始权重，隔离新增role造成的RNG变化,不足以解释性能差异,[v2-initialization-control-20261125](../../runs/v2-initialization-control-20261125),历史结果；以docs/CHANGELOG.md和EXPERIMENT_RESULTS.md的最终决定为准
+完整修正V2主线,旧输出头、全部事实修正,1024批完整,v2-factual-corrections-20261125,最终交付
+旧头+完整控制JSON,32维编码零投影加回场景,seed17完整；中段+5.03pp、末段-1.04pp,v2-legacy-control-addback-20261126,不纳入交付
+字段学习加权,聚合增加可学习标量权重,早期22.27%三星，阶段停止,v2-legacy-field-weights-20261127,不纳入交付
+第四层身份初始化融合,增加一层全局融合,早期12.5%三星，阶段停止,v2-legacy-fusion4-identity-20261127,不纳入交付
+数值三特征残差,完整三特征增加至V2数值路径,1024批；末段82.99%，低于基线85.94%,v2-legacy-numeric3-residual-20261127,不纳入交付
+修正V2第二种子,train seed23、eval seed17,1024批完整；末段84.90%,v2-seed23-anchor-20261128,对照证据
+控制JSON第二种子,train seed23、eval seed17,371批按用户要求停止；已完成中段4点60.94% vs68.36%,v2-seed23-control-20261128,不纳入交付；末段未完成
+递归聚合残差候选,+0参数、直接字段向量残差、独立manifest,仅离线检查，未正式训练,v2-control-aggregation-residual-candidate-20261129,未启动；不纳入交付

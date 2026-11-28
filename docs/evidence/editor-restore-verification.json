@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "seconds": 4.879147347994149,
+  "native_editor_ready": true,
+  "browser_frame_received": true,
+  "input_bound": true,
+  "exported_layout_matches_saved": true,
+  "layout_counts": {
+    "buildings": 389,
+    "traps": 31,
+    "heroFlags": 3
+  },
+  "native_legacy_coordinate_migration": 0,
+  "native_cancel_clicked": true,
+  "fit_camera_clicked": true,
+  "javascript_exceptions": [],
+  "scope": "Restored Android original editor create, real browser frame, input binding, layout export identity and camera fit; no layout mutation"
+}

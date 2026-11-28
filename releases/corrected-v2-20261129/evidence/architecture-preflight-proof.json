@@ -1,0 +1,65 @@
+{
+  "parameter_count": 2444067,
+  "original_v2_architecture_exact": true,
+  "shape_changes": {
+    "backbone.typed_encoder.roles.weight": {
+      "old": [
+        40,
+        8
+      ],
+      "new": [
+        41,
+        8
+      ]
+    }
+  },
+  "new_parameters": 8,
+  "reason": "One additional observed relation role, not a network redesign",
+  "protocol": {
+    "deployment_exclusion": "first_successful_flag_or_siege",
+    "hero_mode_switch": "until_hero_deployment",
+    "protocol": "coc-unified-attack-v3",
+    "operations": [
+      "add_troop",
+      "add_spell",
+      "add_siege",
+      "select_hero",
+      "set_equipment",
+      "set_pet",
+      "set_hero_mode",
+      "start_attack",
+      "deploy_troop",
+      "cast_spell",
+      "deploy_hero",
+      "deploy_siege",
+      "deploy_reinforcements",
+      "activate_hero_ability",
+      "unload_siege",
+      "redeploy_recalled",
+      "wait"
+    ],
+    "fields": [
+      "operation",
+      "source",
+      "resource",
+      "equipment",
+      "pet",
+      "hero",
+      "mode",
+      "group"
+    ],
+    "tick_unit": 1,
+    "coordinates": "half_tile_100x100_plus_256_native_offsets",
+    "battle_sequence": "one_action_per_decision_normal_native_tick_then_feedback",
+    "action_ticks": 1,
+    "wait_ticks": "quantity",
+    "quantity_scope": "same_resource_same_position",
+    "reward": "2*stars+destruction/100",
+    "advantage": "group_population_std_floor_1e-6",
+    "sha256": "7b473ad0d33c2c5ae76faac2cf97c2d76340d7305edb8c20453ad1bf9d21b9bb"
+  },
+  "registry": "8075aa5eab92ce19bb9023e487bd8daa9bbfa14e45e626993266fc87297c17e7",
+  "source_files_checked": 271,
+  "fresh_seed": 17,
+  "resume": null
+}

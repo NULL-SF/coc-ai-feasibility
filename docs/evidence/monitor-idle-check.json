@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "default_monitor_preserved_without_training_pointer": true,
+  "no_accidental_root_monitor_file": true
+}
