@@ -34,7 +34,7 @@ sudo apt-get update && sudo apt-get install -y curl
 然后复制下面整条命令：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/main/install.sh -o /tmp/coc-install.sh && bash /tmp/coc-install.sh
+curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/experience-v1/install.sh -o /tmp/coc-install.sh && bash /tmp/coc-install.sh
 ```
 
 默认安装到你的个人目录 `~/coc-offline-lab/`，不会覆盖其他同名文件夹中的非项目内容。如果从已克隆仓库运行 `bash install.sh`，就安装在该仓库里。

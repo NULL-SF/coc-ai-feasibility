@@ -17,7 +17,7 @@
 已验收目标为 **Ubuntu 22.04 / Intel或AMD 64位 / 可用KVM**。无需GPU，不用理解AI代码。打开终端复制：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/main/install.sh -o /tmp/coc-install.sh && bash /tmp/coc-install.sh
+curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/experience-v1/install.sh -o /tmp/coc-install.sh && bash /tmp/coc-install.sh
 ```
 
 安装器自动准备Python、下载并校验模型与模拟器、恢复Android、启动原生界面；可能需要本机管理员密码。默认安装目录 `~/coc-offline-lab`，建议预留60GB磁盘，首次下载约10GB另加Python依赖。需要网络能访问GitHub。没有curl时先安装curl；没有KVM时用 `bash /tmp/coc-install.sh --mode model` 体验CPU模型。
