@@ -1,37 +1,74 @@
-# 部落冲突离线战斗与攻击模型
+# Clash Offline Lab · 部落冲突离线战斗 AI
 
-2026-11-29已收口交付：**完整修正V2**。本轮架构试错已停止，不再自动训练。
+从部队与法术选配，到部署、技能和等待，用统一策略连接原版战斗引擎。仓库包含模型、训练流程、完整数据、模拟器宿主源码和可复现交付文档。
 
-唯一最终交付目录是 [`releases/corrected-v2-20261129/`](releases/corrected-v2-20261129/README.md)，`releases/current`为其别名。本仓库的根目录Python包链接到冻结交付源码；原本机研究工作区不在此仓库内。
+**最终版本：完整修正 V2** · 244 万参数 · FP32 · 递归实体编码 + 3 层全局 Transformer + 条件动作解码。
 
-## 阅读入口
+[第一次使用](docs/GETTING_STARTED.md) · [模型与模拟器下载](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129) · [模型架构](docs/MODEL_ARCHITECTURE.md) · [实验曲线](docs/EXPERIMENT_RESULTS.md)
 
-- [模型架构](docs/MODEL_ARCHITECTURE.md)
-- [训练与验证流程](docs/TRAINING_WORKFLOW.md)
-- [数据集来源与构建](docs/DATASET_BUILD.md)
-- [模拟器构建](docs/SIMULATOR_BUILD.md)
+![原生战斗界面](docs/figures/delivery-native-battle.png)
 
-公开仓库：[NULL-SF/coc-ai-feasibility](https://github.com/NULL-SF/coc-ai-feasibility)。模型和模拟器下载：[交付 Release](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129)。
+*真实恢复验收截图；界面回放列表含历史模型，截图不代表最终交付模型的战绩。*
 
-先按 [新机器恢复与运行](docs/QUICKSTART.md) 安装依赖和恢复附件。单独克隆源码不包含模型与原生运行资源。
-
-- [最终交付与使用方法](docs/DELIVERY.md)
-- [一路以来的改动及最终去留](docs/CHANGELOG.md)
-- [实验曲线与结果](docs/EXPERIMENT_RESULTS.md)
-- [24组事实修正](docs/FACTUAL_CORRECTIONS.md)
-- [目录划分](docs/DIRECTORY_MAP.md)
-- [GitHub上传准备](docs/GITHUB_PREPARATION.md)
-
-交付采用递归实体编码、3层全局融合、2层解码、原版条件输出头，FP32、tick1。选中检查点在固定64阵型验证中61个三星（95.31%）；同次训练末段九次验证均值85.94%。没有得到稳定超过修正V2的版本，也未达到100%三星。
+## 先看项目：只需 Python 3
 
 ```bash
-.venv/bin/python releases/current/policy.py --device cpu
+git clone https://github.com/NULL-SF/coc-ai-feasibility.git
+cd coc-ai-feasibility
+python3 tools/preview_project.py
 ```
 
-原版引擎固定国际服18.647.5、资源18.647.3；APK/原生资源及本地依赖不随源码上传。历史实验和数据在本机runs/保留，旧文档原稿在docs/history/。
+打开 **http://127.0.0.1:8080/showcase/**，查看界面截图、架构流程和验证曲线。无需安装依赖、下载模型或启动模拟器。此页面是静态展示；实时对战另按运行指南启动。
 
-此目录已是清理后的GitHub仓库。初始化依赖见 `docs/GITHUB_PREPARATION.md`；权重按 `MODEL_WEIGHTS.md` 单独发布。原工作区的 runs/、APK、缓存和原始聊天不在Git提交中。
+## 开始使用
 
-独立恢复的实际通过范围与剩余条件见 [恢复检查记录](docs/CLEAN_RESTORE_VERIFICATION.md)。
+| 你想做什么 | 从这里开始 | 需要什么 |
+|---|---|---|
+| 了解项目与查看展示 | 上面的展示命令 | Python 3 |
+| 加载模型、跑通原生对战验收 | [首次使用 · 路线 2](docs/GETTING_STARTED.md#2-运行交付模型下载两个包) | Python 3.11 依赖、模型包、训练模拟器包；Linux x86_64 |
+| 从头或恢复训练 | [训练流程](docs/TRAINING_WORKFLOW.md) | 前述环境与 NVIDIA GPU |
+| 操作原生战斗和布阵界面 | [Android 界面启动](docs/QUICKSTART.md#android-交互界面) | Android 分卷、KVM 和界面服务 |
 
-完整原始数据和固定训练划分在datasets/，可编译的宿主源码在simulator/src/；原版引擎/权重仍按附件恢复。
+首次运行无需下载 Android 整机与 SDK/NDK。安装与附件恢复的完整步骤见 [运行指南](docs/QUICKSTART.md)。
+
+## 模型如何决策
+
+```mermaid
+flowchart LR
+    A[实体、资源与全局状态] --> B[递归对象编码 D=128]
+    B --> C[3 层全局 Transformer]
+    C --> D[2 层条件解码]
+    D --> E[合法操作 → 数量 → 位置]
+    E --> F[原版引擎执行]
+    F --> A
+```
+
+一个策略同时负责选配与战斗。最终版本使用完整修正 V2 的条件自回归输出头，无独立空间网格分支；V3 等方案的去留见 [改动汇总](docs/CHANGELOG.md)。
+
+## 已有结果
+
+| 数据 / 模型 | 结果 |
+|---|---:|
+| 固定训练 / 验证阵型 | 367 / 64 |
+| 末段 9 次验证平均三星率 | 85.94% |
+| 选中检查点的验证三星数 | 61 / 64（95.31%） |
+
+![验证曲线](docs/figures/architecture-validation.png)
+
+选中检查点为 batch960，末段均值覆盖 768–1024 批。固定验证集参与方案选择，无独立测试集。尚未得到稳定超过修正 V2 的方案，也未达到 100% 三星。完整对照与第二种子复测见 [实验结果](docs/EXPERIMENT_RESULTS.md)。
+
+## 目录与文档
+
+唯一冻结交付目录为 [`releases/corrected-v2-20261129/`](releases/corrected-v2-20261129/README.md)，`releases/current` 为其别名。
+
+| 目录 | 内容 |
+|---|---|
+| releases/current/ | 模型加载、训练入口与冻结源码 |
+| datasets/ | 完整原始数据、筛选配方与固定训练/验证划分 |
+| simulator/ | 模拟器宿主源码与构建清单 |
+| showcase/ | 无依赖可视化展示 |
+| docs/ | 使用、架构、实验与构建文档；历史材料在 history/ |
+
+[数据集构建](docs/DATASET_BUILD.md) · [模拟器构建](docs/SIMULATOR_BUILD.md) · [24 组事实修正](docs/FACTUAL_CORRECTIONS.md) · [交付验收](docs/CLEAN_RESTORE_VERIFICATION.md) · [全部文档](docs/README.md)
+
+模型检查点与原生资源通过 Release 附件恢复，不进入普通 Git。引擎固定国际服 18.647.5、资源 18.647.3。本项目为非官方研究项目。

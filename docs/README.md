@@ -1,5 +1,7 @@
 # 当前交付文档
 
+**新用户先看 [第一次使用](GETTING_STARTED.md)**。无需附件即可运行 `python3 tools/preview_project.py` 查看项目展示。
+
 - [完整架构](MODEL_ARCHITECTURE.md)
 - [完整训练与验证流程](TRAINING_WORKFLOW.md)
 - [数据集来源与构建](DATASET_BUILD.md)
