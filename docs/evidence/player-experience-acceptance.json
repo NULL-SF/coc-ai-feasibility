@@ -16,7 +16,10 @@
       "cached correct asset no network request",
       "truncated body retains progress and resumes",
       "SHA256 mismatch retries"
-    ]
+    ],
+    "public_source_snapshot_download_verified": true,
+    "public_source_endpoint": "https://api.github.com/repos/NULL-SF/coc-ai-feasibility/tarball/main",
+    "public_source_bootstrap_showcase_completed": true
   },
   "launcher": {
     "android_boot_automatic": true,

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Public bootstrap: curl -fsSL .../install.sh | bash
+# Public bootstrap: download this file, then bash it. Uses official GitHub source.
 set -euo pipefail
 for arg in "$@"; do
   if [[ "$arg" == --help || "$arg" == -h ]]; then
@@ -15,15 +15,15 @@ if [[ -n "${BASH_SOURCE[0]:-}" && -f "${BASH_SOURCE[0]}" ]]; then
 fi
 if [[ -z "$local_root" && -f ./tools/install_experience.py ]]; then local_root="$PWD"; fi
 if [[ -z "$local_root" ]]; then
-  for tool in git python3; do
+  for tool in python3 curl tar; do
     if ! command -v "$tool" >/dev/null 2>&1; then
-      echo '安装获取源码需要的 git、python3、curl（可能要求本机管理员密码）……'
+      echo '安装获取源码需要的 python3、curl、tar（可能要求本机管理员密码）……'
       if [[ "$(id -u)" == 0 ]]; then
         apt-get update
-        apt-get install -y git python3 curl
+        apt-get install -y python3 curl tar
       else
         sudo apt-get update
-        sudo apt-get install -y git python3 curl
+        sudo apt-get install -y python3 curl tar
       fi
       break
     fi
@@ -33,7 +33,19 @@ if [[ -z "$local_root" ]]; then
     echo "安装目录已存在且不是本项目，拒绝覆盖：$local_root" >&2; exit 1
   fi
   if [[ ! -e "$local_root" ]]; then
-    git -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1024 -c http.lowSpeedTime=60 clone https://github.com/NULL-SF/coc-ai-feasibility.git "$local_root"
+    # Players need current source/data, not Git history or GitHub credentials.
+    source_staging="$(mktemp -d "${TMPDIR:-/tmp}/coc-source.XXXXXX")"
+    trap 'rm -rf "$source_staging"' EXIT
+    curl -fL --retry 3 --connect-timeout 15 --speed-limit 1024 --speed-time 60 \
+      https://api.github.com/repos/NULL-SF/coc-ai-feasibility/tarball/main \
+      -o "$source_staging/source.tar.gz"
+    mkdir "$source_staging/tree"
+    tar -xzf "$source_staging/source.tar.gz" --strip-components=1 -C "$source_staging/tree"
+    [[ -f "$source_staging/tree/tools/install_experience.py" ]] || { echo '源码包缺少安装入口' >&2; exit 1; }
+    mkdir -p "$(dirname "$local_root")"
+    mv "$source_staging/tree" "$local_root"
+    rm -rf "$source_staging"
+    trap - EXIT
   fi
 fi
 cd "$local_root"

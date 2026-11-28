@@ -43,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/main/ins
 
 ### 安装器会自动做什么
 
-1. 获取项目源码和数据。
+1. 从GitHub官方源码归档获取项目和数据，不要求Git或GitHub凭证。
 2. 安装Ubuntu系统依赖，并检查KVM。
 3. 安装/复用Python3.11，建立项目独立的 `.venv` 环境。
 4. 安装项目锁定版本的Python依赖。
@@ -199,4 +199,4 @@ AI不是一组手写“先下胖子、再下法师”的固定规则。它从当
 
 ## 本次入口实际验收
 
-[玩家入口验收记录](evidence/player-experience-acceptance.json)：在独立源码目录实际运行安装器、恢复核心和Android归档、自动开机和通信、浏览器真实部署与布阵、Ctrl+C进程清理，以及完整AI小场景。系统工具和Python依赖已预装，下载复用了逐包哈希校验的本地归档缓存；这不等于对每种操作系统或网络都完成了全新安装。下载中断、断点恢复与损坏重试另通过本地HTTP测试。
+[玩家入口验收记录](evidence/player-experience-acceptance.json)：在独立源码目录实际运行安装器、恢复核心和Android归档、自动开机和通信、浏览器真实部署与布阵、Ctrl+C进程清理，以及完整AI小场景。系统工具和Python依赖已预装，下载复用了逐包哈希校验的本地归档缓存；这不等于对每种操作系统或网络都完成了全新安装。公开GitHub源码归档的下载与安装引导已实际跑通；大附件下载中断、断点恢复与损坏重试另通过本地HTTP测试。
