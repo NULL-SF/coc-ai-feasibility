@@ -1,0 +1,166 @@
+{
+  "verified_at": "2026-11-28T21:12:41.337373+00:00",
+  "repository": "https://github.com/NULL-SF/coc-ai-feasibility",
+  "visibility": "public",
+  "release": "https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129",
+  "release_published": true,
+  "main_at_upload": "c0dcd58188eba08498cf6f604b988a789394fff2",
+  "delivery_tag_commit": "c0dcd58188eba08498cf6f604b988a789394fff2",
+  "assets": [
+    {
+      "name": "model-weights.tar.gz",
+      "bytes": 53354108,
+      "sha256": "d25aeb50a9e5f5a9b62aaf126d9ebb14abc298e7304661e9e334c920082f41b9",
+      "remote_bytes": 53354108,
+      "remote_digest": "sha256:d25aeb50a9e5f5a9b62aaf126d9ebb14abc298e7304661e9e334c920082f41b9",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "simulator-runtime.tar.gz",
+      "bytes": 1848499188,
+      "sha256": "d047b75d298c1ec10add6d283628caa0dce2e18c9ac61ca33ed92982a99ea4ea",
+      "remote_bytes": 1848499188,
+      "remote_digest": "sha256:d047b75d298c1ec10add6d283628caa0dce2e18c9ac61ca33ed92982a99ea4ea",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "simulator-build-support.tar.gz",
+      "bytes": 53412353,
+      "sha256": "2b4d2ca1f0c19801177e4c802eaadd49539fec3c2081581a9d6dde14a44612f1",
+      "remote_bytes": 53412353,
+      "remote_digest": "sha256:2b4d2ca1f0c19801177e4c802eaadd49539fec3c2081581a9d6dde14a44612f1",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "dataset-source-original.zip",
+      "bytes": 113272848,
+      "sha256": "cfcf17d752a3a80a2b6cdd62a4a6ba8bfbda63e84035d81fb63d87bd5237f20e",
+      "remote_bytes": 113272848,
+      "remote_digest": "sha256:cfcf17d752a3a80a2b6cdd62a4a6ba8bfbda63e84035d81fb63d87bd5237f20e",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 967,
+      "sha256": "b19a7a73ee648dcd5aaa18b6c3854b27026de70ab12658bdaa9e922328cb3fce",
+      "remote_bytes": 967,
+      "remote_digest": "sha256:b19a7a73ee648dcd5aaa18b6c3854b27026de70ab12658bdaa9e922328cb3fce",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "README.md",
+      "bytes": 3261,
+      "sha256": "689f4f36553b96bc9609eaa454365177ba3aeefc5b78e8a08510de1872f321da",
+      "remote_bytes": 3261,
+      "remote_digest": "sha256:689f4f36553b96bc9609eaa454365177ba3aeefc5b78e8a08510de1872f321da",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "bundle-manifest.json",
+      "bytes": 1386730,
+      "sha256": "a1af26a08d8e8b65a5b0c11680851eb6ae43d9536ea0ab685d95f32999edd421",
+      "remote_bytes": 1386730,
+      "remote_digest": "sha256:a1af26a08d8e8b65a5b0c11680851eb6ae43d9536ea0ab685d95f32999edd421",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development-manifest.json",
+      "bytes": 2156,
+      "sha256": "2f47f021e10334afd4b05d7b8ac791168ad365605cfceda33ed3cda2a2fd390c",
+      "remote_bytes": 2156,
+      "remote_digest": "sha256:2f47f021e10334afd4b05d7b8ac791168ad365605cfceda33ed3cda2a2fd390c",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "simulator-build-support-manifest.json",
+      "bytes": 495,
+      "sha256": "741762568ca0cf78d143f28a356a05f48d34879347a5cafbad9fa9ba45d94c01",
+      "remote_bytes": 495,
+      "remote_digest": "sha256:741762568ca0cf78d143f28a356a05f48d34879347a5cafbad9fa9ba45d94c01",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "model-config.json",
+      "bytes": 824,
+      "sha256": "e7874877c81a81b14dc5dc4c566d622aae7fb823a217b70f93fb77a33abdcc59",
+      "remote_bytes": 824,
+      "remote_digest": "sha256:e7874877c81a81b14dc5dc4c566d622aae7fb823a217b70f93fb77a33abdcc59",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "final-acceptance.json",
+      "bytes": 699,
+      "sha256": "479190b9bdee69a7f9cb387f1919f929434a1abc51013964946bf05bdc43c46c",
+      "remote_bytes": 699,
+      "remote_digest": "sha256:479190b9bdee69a7f9cb387f1919f929434a1abc51013964946bf05bdc43c46c",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "careful-delivery-audit.json",
+      "bytes": 1216,
+      "sha256": "fd1021c6c73941232d674d67f078955c3662cb3a91ed3d9e1000b431a1bb74a9",
+      "remote_bytes": 1216,
+      "remote_digest": "sha256:fd1021c6c73941232d674d67f078955c3662cb3a91ed3d9e1000b431a1bb74a9",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development.tar.gz.part000",
+      "bytes": 1992294400,
+      "sha256": "c91a6d358fa75e83833b8840ce9afe27efb238ea11eedb5e883e3635b1361073",
+      "remote_bytes": 1992294400,
+      "remote_digest": "sha256:c91a6d358fa75e83833b8840ce9afe27efb238ea11eedb5e883e3635b1361073",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development.tar.gz.part001",
+      "bytes": 1992294400,
+      "sha256": "734a8efae61cbe5d5d302e852a8a6aa4ff1d7d6b7cab7291c02e398fb67cb780",
+      "remote_bytes": 1992294400,
+      "remote_digest": "sha256:734a8efae61cbe5d5d302e852a8a6aa4ff1d7d6b7cab7291c02e398fb67cb780",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development.tar.gz.part002",
+      "bytes": 1992294400,
+      "sha256": "bda24f32974859e7a6302a4fe01c8b956ac07d83b535cb2be2d5dc9d547964d2",
+      "remote_bytes": 1992294400,
+      "remote_digest": "sha256:bda24f32974859e7a6302a4fe01c8b956ac07d83b535cb2be2d5dc9d547964d2",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development.tar.gz.part003",
+      "bytes": 1992294400,
+      "sha256": "09de7901d16c239540880f72c4a525a67f2d0fbb56d64164d9e76cc9954711e3",
+      "remote_bytes": 1992294400,
+      "remote_digest": "sha256:09de7901d16c239540880f72c4a525a67f2d0fbb56d64164d9e76cc9954711e3",
+      "state": "uploaded",
+      "ok": true
+    },
+    {
+      "name": "android-development.tar.gz.part004",
+      "bytes": 96288226,
+      "sha256": "09fd62c3d868db0a20cc3be418e155be3ecbdc939bfec56dd20b36ad3fe1c455",
+      "remote_bytes": 96288226,
+      "remote_digest": "sha256:09fd62c3d868db0a20cc3be418e155be3ecbdc939bfec56dd20b36ad3fe1c455",
+      "state": "uploaded",
+      "ok": true
+    }
+  ],
+  "total_bytes": 10135400671,
+  "ok": true
+}
