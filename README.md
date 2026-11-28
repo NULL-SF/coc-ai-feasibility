@@ -1,6 +1,8 @@
 # Clash Offline Lab · 部落冲突离线战斗 AI
 
-从部队与法术选配，到部署、技能和等待，用统一策略连接原版战斗引擎。仓库包含模型、训练流程、完整数据、模拟器宿主源码和可复现交付文档。
+这是一个在本地离线环境中训练 AI 打部落冲突的研究项目。给定防守阵型和可用资源，AI 先选择部队、法术与英雄，再决定部署、技能和等待；保存的原版游戏引擎执行动作并计算结果。
+
+仓库提供已训练模型、训练程序、数据、原生引擎运行附件与界面。无需连接你的正式游戏账号。第一次接触本项目，请先读 **[从零开始教程](docs/GETTING_STARTED.md)**：它从终端与下载操作开始，逐步说明每一步的成功标志和常见错误。
 
 **最终版本：完整修正 V2** · 244 万参数 · FP32 · 递归实体编码 + 3 层全局 Transformer + 条件动作解码。
 
@@ -25,9 +27,9 @@ python3 tools/preview_project.py
 | 你想做什么 | 从这里开始 | 需要什么 |
 |---|---|---|
 | 了解项目与查看展示 | 上面的展示命令 | Python 3 |
-| 加载模型、跑通原生对战验收 | [首次使用 · 路线 2](docs/GETTING_STARTED.md#2-运行交付模型下载两个包) | Python 3.11 依赖、模型包、训练模拟器包；Linux x86_64 |
+| 加载模型、跑通原生对战验收 | [从零开始 · 第二部分](docs/GETTING_STARTED.md#第二部分在-linux-上跑通已训练模型) | Python 3.11 依赖、模型包、训练模拟器包；Linux x86_64 |
 | 从头或恢复训练 | [训练流程](docs/TRAINING_WORKFLOW.md) | 前述环境与 NVIDIA GPU |
-| 操作原生战斗和布阵界面 | [Android 界面启动](docs/QUICKSTART.md#android-交互界面) | Android 分卷、KVM 和界面服务 |
+| 操作原生战斗和布阵界面 | [Android 界面逐步教程](docs/ANDROID_FIRST_RUN.md) | Android 分卷、KVM 和界面服务 |
 
 首次运行无需下载 Android 整机与 SDK/NDK。安装与附件恢复的完整步骤见 [运行指南](docs/QUICKSTART.md)。
 

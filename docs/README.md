@@ -1,6 +1,6 @@
 # 当前交付文档
 
-**新用户先看 [第一次使用](GETTING_STARTED.md)**。无需附件即可运行 `python3 tools/preview_project.py` 查看项目展示。
+**新用户先看 [从零开始教程](GETTING_STARTED.md)**：项目是什么、下载什么、逐步命令、成功标志、训练和常见问题。原生画面与鼠标操作另见 [Android 首次启动](ANDROID_FIRST_RUN.md)。无需附件即可运行 `python3 tools/preview_project.py` 查看项目展示。
 
 - [完整架构](MODEL_ARCHITECTURE.md)
 - [完整训练与验证流程](TRAINING_WORKFLOW.md)

@@ -1,5 +1,7 @@
 # 新机器恢复与运行
 
+本文是命令速查。第一次接触本项目，请按 [从零开始教程](GETTING_STARTED.md) 连续操作；真实原生画面与鼠标操作请按 [Android 首次启动](ANDROID_FIRST_RUN.md)。教程包含本页省略的下载、解释器安装、预期输出和故障处理。
+
 支持入口是固定模型加载、选配与原版引擎对战、继续训练及 Android 交互界面。历史研究脚本保留供查阅，不作为逐个可运行的产品入口。
 
 ## 环境
@@ -13,7 +15,7 @@ python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements-training.txt
 ```
 
-如果发行版不提供 python3.11-venv，先安装 Python 3.11 再创建环境。系统需允许当前用户创建用户及网络命名空间；检查工具会报告实际错误。仅 CPU 推理可以使用对应版本的 CPU PyTorch，当前严格复核采用上述 CUDA 构建在 CPU 上执行。GPU 训练另需与该 CUDA 构建兼容的 NVIDIA 驱动。
+如果发行版不提供 python3.11-venv，使用 [从零开始教程](GETTING_STARTED.md) 中的 uv 安装方式创建 Python 3.11 环境。系统需允许当前用户创建用户及网络命名空间；检查工具会报告实际错误。仅 CPU 推理可以使用对应版本的 CPU PyTorch，当前严格复核采用上述 CUDA 构建在 CPU 上执行。GPU 训练另需与该 CUDA 构建兼容的 NVIDIA 驱动。
 
 ## 获取并恢复附件
 
