@@ -17,7 +17,7 @@ python3.11 -m venv .venv
 
 ## 获取并恢复附件
 
-克隆源码后，在仓库根目录放入模型包、训练模拟器包和 SHA256SUMS。Android 包仅交互界面需要。先根据清单检查已下载附件的 SHA256。
+从 [GitHub Release](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129) 下载附件。克隆源码后，在仓库根目录放入模型包、训练模拟器包和 SHA256SUMS。Android 包仅交互界面需要。先根据清单检查已下载附件的 SHA256。
 
 ```bash
 tar -xzf model-weights.tar.gz

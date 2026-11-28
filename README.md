@@ -2,7 +2,7 @@
 
 2026-11-29已收口交付：**完整修正V2**。本轮架构试错已停止，不再自动训练。
 
-唯一最终交付目录是 [`releases/corrected-v2-20261129/`](releases/corrected-v2-20261129/README.md)，`releases/current`为其别名。此待上传仓库的根目录Python包链接到冻结交付源码；原本机研究工作区不在此仓库内。
+唯一最终交付目录是 [`releases/corrected-v2-20261129/`](releases/corrected-v2-20261129/README.md)，`releases/current`为其别名。本仓库的根目录Python包链接到冻结交付源码；原本机研究工作区不在此仓库内。
 
 ## 阅读入口
 
@@ -10,6 +10,8 @@
 - [训练与验证流程](docs/TRAINING_WORKFLOW.md)
 - [数据集来源与构建](docs/DATASET_BUILD.md)
 - [模拟器构建](docs/SIMULATOR_BUILD.md)
+
+公开仓库：[NULL-SF/coc-ai-feasibility](https://github.com/NULL-SF/coc-ai-feasibility)。模型和模拟器下载：[交付 Release](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129)。
 
 先按 [新机器恢复与运行](docs/QUICKSTART.md) 安装依赖和恢复附件。单独克隆源码不包含模型与原生运行资源。
 
