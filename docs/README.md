@@ -1,5 +1,9 @@
 # 当前交付文档
 
+- **CoC玩家：[一键安装与体验](PLAYER_GUIDE.md)**，自动安装、菜单启动、操作和排错。
+- **AI开发者：[完整网络技术规格](NETWORK_SPEC.md)**，逐层架构、张量、输入与概率/训练数学合同。
+- [实际模型层与状态张量清单](evidence/model-layer-inventory.json)；可用 tools/inspect_delivery_model.py 重新导出。
+
 **新用户先看 [从零开始教程](GETTING_STARTED.md)**：项目是什么、下载什么、逐步命令、成功标志、训练和常见问题。原生画面与鼠标操作另见 [Android 首次启动](ANDROID_FIRST_RUN.md)。无需附件即可运行 `python3 tools/preview_project.py` 查看项目展示。
 
 - [完整架构](MODEL_ARCHITECTURE.md)

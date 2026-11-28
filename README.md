@@ -6,11 +6,36 @@
 
 **最终版本：完整修正 V2** · 244 万参数 · FP32 · 递归实体编码 + 3 层全局 Transformer + 条件动作解码。
 
-[第一次使用](docs/GETTING_STARTED.md) · [模型与模拟器下载](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129) · [模型架构](docs/MODEL_ARCHITECTURE.md) · [实验曲线](docs/EXPERIMENT_RESULTS.md)
+[玩家一键安装](docs/PLAYER_GUIDE.md) · [AI开发者：完整网络规格](docs/NETWORK_SPEC.md) · [手动安装教程](docs/GETTING_STARTED.md) · [模型与模拟器下载](https://github.com/NULL-SF/coc-ai-feasibility/releases/tag/corrected-v2-20261129) · [模型架构](docs/MODEL_ARCHITECTURE.md) · [实验曲线](docs/EXPERIMENT_RESULTS.md)
 
 ![原生战斗界面](docs/figures/delivery-native-battle.png)
 
 *真实恢复验收截图；界面回放列表含历史模型，截图不代表最终交付模型的战绩。*
+
+## CoC 玩家：安装后直接体验
+
+已验收目标为 **Ubuntu 22.04 / Intel或AMD 64位 / 可用KVM**。无需GPU，不用理解AI代码。打开终端复制：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/NULL-SF/coc-ai-feasibility/main/install.sh -o /tmp/coc-install.sh && bash /tmp/coc-install.sh
+```
+
+安装器自动准备Python、下载并校验模型与模拟器、恢复Android、启动原生界面；可能需要本机管理员密码。默认安装目录 `~/coc-offline-lab`，建议预留60GB磁盘，首次下载约10GB另加Python依赖。需要网络能访问GitHub。没有curl时先安装curl；没有KVM时用 `bash /tmp/coc-install.sh --mode model` 体验CPU模型。
+
+以后只需：
+
+```bash
+cd ~/coc-offline-lab
+bash play.sh
+```
+
+菜单包括原生手动战斗/布阵、AI完整小场景、静态展示和环境诊断。AI小场景是命令行对战，不与手动战场网页自动联动。**安装及体验都不启动长期训练、不覆盖交付权重。** [玩家完整图文指南 →](docs/PLAYER_GUIDE.md)
+
+## AI 开发者：从真正的网络与建模开始
+
+[完整网络技术规格](docs/NETWORK_SPEC.md)逐层解释：类型/字段/状态embedding、数值与向量编码、三分支归属门控、递归聚合、召回英雄完整路径、张量形状、全局与条件Transformer、数量/坐标分布、联合概率、组相对PPO目标和缓存/并行合同。
+
+另附 [从实际检查点导出的层与张量清单](docs/evidence/model-layer-inventory.json)（187个状态张量）、[事实修正](docs/FACTUAL_CORRECTIONS.md)、[训练流程](docs/TRAINING_WORKFLOW.md)和[数据集构建](docs/DATASET_BUILD.md)。最终网络与历史V3方案有明确区分。
 
 ## 先看项目：只需 Python 3
 

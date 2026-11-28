@@ -1,0 +1,105 @@
+{
+  "verified_at": "2026-11-28T22:09:17.648170+00:00",
+  "passed": true,
+  "scope": "Actual new installer and launcher against independent source export and actual delivered archives. Python packages and host system tools were already present; downloads reused hash-verified local archive cache. Not a fresh OS install, Windows/macOS validation, network speed guarantee or policy benchmark.",
+  "installer": {
+    "model_mode_completed": true,
+    "player_mode_completed": true,
+    "actual_core_and_android_archive_extraction": true,
+    "existing_python_environment_reused": true,
+    "system_packages_preinstalled": true,
+    "download_cache_reused": true,
+    "download_unit_checks": [
+      "real local HTTP",
+      "partial download resumes",
+      "ignored Range restarts safely",
+      "cached correct asset no network request",
+      "truncated body retains progress and resumes",
+      "SHA256 mismatch retries"
+    ]
+  },
+  "launcher": {
+    "android_boot_automatic": true,
+    "frida_connect_automatic": true,
+    "interface_start_automatic": true,
+    "waited_for_real_native_frame": true,
+    "ctrl_c_closed_owned_processes": true,
+    "owned_process_ids_after_shutdown": []
+  },
+  "ai_demo": {
+    "complete_episode": true,
+    "outcome": {
+      "stars": 2,
+      "destruction": 50,
+      "ended": true,
+      "remaining_native": 133,
+      "source": "native-stars-d87540-damage-1d0-timer-105c410"
+    },
+    "action_count": 14,
+    "seconds": 21.363169335003477,
+    "checkpoint_unchanged": true,
+    "training_started": false,
+    "scope": "Complete sampled policy episode on small synthetic fixture; not fixed validation set or quality benchmark"
+  },
+  "cpu_end_to_end": {
+    "passed": true,
+    "sample_replay_max_abs_error": 0.0,
+    "checkpoints_overwritten": false
+  },
+  "native_browser": {
+    "passed": true,
+    "seconds": 3.774234938027803,
+    "native_frame_size": [
+      1280,
+      720
+    ],
+    "browser_deploy_command": {
+      "command_type": 7885,
+      "kind": "troop",
+      "data": 4000013,
+      "x": 0.984375,
+      "y": 24.01953125,
+      "result": 0,
+      "clock": 0
+    },
+    "paused": true,
+    "single_step_before": 16,
+    "single_step_after": 17,
+    "native_image_updated": true,
+    "javascript_exceptions": [],
+    "scope": "Restored Android/KVM: real original GLES frame, browser troop-card/world clicks, native successful deployment feedback, pause and single-step; not exhaustive gameplay coverage"
+  },
+  "native_editor": {
+    "passed": true,
+    "seconds": 37.78257544801454,
+    "native_editor_ready": true,
+    "browser_frame_received": true,
+    "input_bound": true,
+    "exported_layout_matches_saved": true,
+    "layout_counts": {
+      "buildings": 389,
+      "traps": 31,
+      "heroFlags": 3
+    },
+    "native_legacy_coordinate_migration": 3,
+    "native_cancel_clicked": true,
+    "fit_camera_clicked": true,
+    "javascript_exceptions": [],
+    "scope": "Restored Android original editor create, real browser frame, input binding, layout export identity and camera fit; no layout mutation"
+  },
+  "network_specification": {
+    "model_inventory_regenerated_in_restored_tree_matches": true,
+    "parameters": 2444067,
+    "trainable_parameters": 2444064,
+    "state_tensor_count": 187
+  },
+  "showcase": {
+    "browser_errors": [],
+    "responsive_widths": [
+      390,
+      760,
+      1440
+    ],
+    "screenshots_switch": true
+  }
+}

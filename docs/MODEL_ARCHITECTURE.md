@@ -1,5 +1,7 @@
 # 交付模型架构：完整修正 V2
 
+本文为概述。逐层尺寸、张量形状、公式、召回实例、概率与训练合同见 **[完整网络技术规格](NETWORK_SPEC.md)**；[实际检查点结构清单](evidence/model-layer-inventory.json)包含全部状态张量。
+
 本文对应 `releases/current/runtime/` 和交付检查点；V3 的共享对象专家、空间分支、内部 Transformer、并行输出头属于历史实验，不是最终网络。主实现是 `training/unified_policy.py`、`typed_entity_encoder.py` 和 `coc_battle/entity_*`。参数总数 **2,444,067**；隐藏维度128，4个注意力头，前馈512，全局编码3层、条件解码2层，dropout=0。
 
 ```mermaid
@@ -32,7 +34,7 @@ flowchart TD
 
 ## 全局融合与解码
 
-实体根、资源根、全局上下文根，以及 scene token 一起进入3层全局自注意力。scene token叠加阶段嵌入和9维控制特征的MLP：阶段、命令预算、原生时钟及已知位、剩余时间及已知位、准备阶段、超级兵种限制和当前已选数量。
+实体根、资源根、全局上下文根，以及 scene token 一起进入3层全局自注意力。scene token叠加阶段嵌入和9维控制特征的MLP：阶段、命令预算、原生时钟及已知位、剩余时间及已知位、准备阶段、超级兵种限制和当前激活超级兵种类型数。
 
 最终版本没有独立空间 CNN、50×50→10×10 网格池化或分支内部 Transformer。空间关系来自实体坐标、全局实体注意力，以及位置头对场景 memory 的查询。两层 Transformer decoder 使用因果 mask，只看已选字段，不能看到未来动作字段。
 
